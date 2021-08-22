@@ -99,7 +99,7 @@
  *
  * Possible values: 2-63
  */
-#define RCC_PLL_M    4
+#define RCC_PLL_M    16
 
 /**
  * Multiplies the input of Main PLL with the factor RCC_PLL_N. This clock frequency
@@ -108,7 +108,7 @@
  * Possible values for RCC_PLL_N:       192 - 432
  * Possible values for RCC_PLL_P_NUM:   2, 4, 6, 8
  */
-#define RCC_PLL_N       180
+#define RCC_PLL_N       360
 
 #define RCC_PLL_P_NUM   2
 

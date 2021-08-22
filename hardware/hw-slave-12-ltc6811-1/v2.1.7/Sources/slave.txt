@@ -1,0 +1,76 @@
+Board Information Report
+Filename     : C:\sandbox\github\foxBMS\hardware\hw-slave-12-ltc6811-1\v2.1.7\Sources\slave.PcbDoc
+Date         : 13/02/2020
+Time         : 7:49:53 AM
+Time Elapsed : 00:00:00
+
+General
+    Board Size, 159.9999mmx100.0001mm
+    Components on board, 493
+count : 2
+
+Non-Plated Hole Size, Pads, Vias
+    0mm, 2, 0
+    2.997mm, 8, 0
+    3.25mm, 4, 0
+count : 3
+
+Plated Hole Size, Pads, Vias
+    0mm, 1276, 0
+    0.3mm, 0, 1838
+    0.5mm, 0, 3
+    0.6mm, 0, 15
+    0.9mm, 8, 0
+    1mm, 82, 0
+    1.016mm, 60, 0
+    3.2mm, 4, 0
+count : 8
+
+Non-Plated Slot Size / Length, Pads
+count : 0
+
+Plated Slot Size / Length, Pads
+count : 0
+
+Top Layer Annular Ring Size, Count
+    -1.997mm, 8
+    0mm, 4
+    0.25mm, 1838
+    0.25mm, 3
+    0.3mm, 15
+    0.5mm, 8
+    0.508mm, 60
+    0.75mm, 82
+    3.8mm, 4
+count : 9
+
+Bottom Layer Annular Ring Size, Count
+    -1.997mm, 8
+    0mm, 4
+    0.25mm, 1838
+    0.25mm, 3
+    0.3mm, 15
+    0.5mm, 8
+    0.508mm, 60
+    0.75mm, 82
+    3.8mm, 4
+count : 9
+
+Track Width, Count
+    0mm, 2
+    0.05mm, 1848
+    0.1mm, 2814
+    0.102mm, 192
+    0.127mm, 8
+    0.152mm, 1
+    0.1524mm, 2704
+    0.2mm, 535
+    0.2032mm, 180
+    0.254mm, 1309
+    0.4mm, 15
+    0.406mm, 3
+    0.4064mm, 454
+    0.6mm, 2
+    0.6096mm, 70
+    0.8128mm, 17
+count : 16

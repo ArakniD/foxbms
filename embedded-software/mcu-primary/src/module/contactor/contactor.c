@@ -73,26 +73,29 @@ static DATA_BLOCK_CURRENT_SENSOR_s cont_current_tab = {0};
 #define CONT_SAVELASTSTATES()   cont_state.laststate = cont_state.state; \
                                 cont_state.lastsubstate = cont_state.substate;
 
-#define CONT_OPENALLCONTACTORS()   CONT_SwitchAllContactorsOff();
+#define CONT_OPENALLCONTACTORS()   		CONT_SwitchAllContactorsOff();
 
-#define CONT_OPENMINUS()       CONT_SetContactorState(CONT_MAIN_MINUS, CONT_SWITCH_OFF);
-#define CONT_CLOSEMINUS()       CONT_SetContactorState(CONT_MAIN_MINUS, CONT_SWITCH_ON);
+#define CONT_OPENMINUS()       			CONT_SetContactorState(CONT_MAIN_MINUS, CONT_SWITCH_OFF);
+#define CONT_CLOSEMINUS()       		CONT_SetContactorState(CONT_MAIN_MINUS, CONT_SWITCH_ON);
 
-#define CONT_OPENPLUS()       CONT_SetContactorState(CONT_MAIN_PLUS, CONT_SWITCH_OFF);
-#define CONT_CLOSEPLUS()       CONT_SetContactorState(CONT_MAIN_PLUS, CONT_SWITCH_ON);
+#define CONT_OPENPLUS()      			CONT_SetContactorState(CONT_MAIN_PLUS, CONT_SWITCH_OFF);
+#define CONT_CLOSEPLUS()       			CONT_SetContactorState(CONT_MAIN_PLUS, CONT_SWITCH_ON);
 
-#define CONT_OPENPRECHARGE()       CONT_SetContactorState(CONT_PRECHARGE_PLUS, CONT_SWITCH_OFF);
-#define CONT_CLOSEPRECHARGE()       CONT_SetContactorState(CONT_PRECHARGE_PLUS, CONT_SWITCH_ON);
+#define CONT_OPENPRECHARGE()       		CONT_SetContactorState(CONT_PRECHARGE_PLUS, CONT_SWITCH_OFF);
+#define CONT_CLOSEPRECHARGE()       	CONT_SetContactorState(CONT_PRECHARGE_PLUS, CONT_SWITCH_ON);
+
+#define CONT_DISABLECONTACTORPOWER() 	CONT_SetContactorPowerSupply(CONT_SWITCH_OFF);
+#define CONT_ENABLECONTACTORPOWER() 	CONT_SetContactorPowerSupply(CONT_SWITCH_ON);
 
 #if BS_SEPARATE_POWERLINES == 1
-#define CONT_OPENCHARGEMINUS()       CONT_SetContactorState(CONT_CHARGE_MAIN_MINUS, CONT_SWITCH_OFF);
-#define CONT_CLOSECHARGEMINUS()       CONT_SetContactorState(CONT_CHARGE_MAIN_MINUS, CONT_SWITCH_ON);
+#define CONT_OPENCHARGEMINUS()       	CONT_SetContactorState(CONT_CHARGE_MAIN_MINUS, CONT_SWITCH_OFF);
+#define CONT_CLOSECHARGEMINUS()       	CONT_SetContactorState(CONT_CHARGE_MAIN_MINUS, CONT_SWITCH_ON);
 
-#define CONT_OPENCHARGEPLUS()       CONT_SetContactorState(CONT_CHARGE_MAIN_PLUS, CONT_SWITCH_OFF);
-#define CONT_CLOSECHARGEPLUS()       CONT_SetContactorState(CONT_CHARGE_MAIN_PLUS, CONT_SWITCH_ON);
+#define CONT_OPENCHARGEPLUS()       	CONT_SetContactorState(CONT_CHARGE_MAIN_PLUS, CONT_SWITCH_OFF);
+#define CONT_CLOSECHARGEPLUS()       	CONT_SetContactorState(CONT_CHARGE_MAIN_PLUS, CONT_SWITCH_ON);
 
-#define CONT_OPENCHARGEPRECHARGE()       CONT_SetContactorState(CONT_CHARGE_PRECHARGE_PLUS, CONT_SWITCH_OFF);
-#define CONT_CLOSECHARGEPRECHARGE()       CONT_SetContactorState(CONT_CHARGE_PRECHARGE_PLUS, CONT_SWITCH_ON);
+#define CONT_OPENCHARGEPRECHARGE()      CONT_SetContactorState(CONT_CHARGE_PRECHARGE_PLUS, CONT_SWITCH_OFF);
+#define CONT_CLOSECHARGEPRECHARGE()     CONT_SetContactorState(CONT_CHARGE_PRECHARGE_PLUS, CONT_SWITCH_ON);
 #endif /* BS_SEPARATE_POWERLINES == 1 */
 
 /*================== Constant and Variable Definitions ====================*/
@@ -132,6 +135,7 @@ static CONT_STATE_REQUEST_e CONT_GetStateRequest(void);
 static CONT_STATE_REQUEST_e CONT_TransferStateRequest(void);
 static uint8_t CONT_CheckReEntrance(void);
 static void CONT_CheckFeedback(void);
+static STD_RETURN_TYPE_e CONT_SetContactorPowerSupply(uint8_t enabled);
 
 /*================== Function Implementations =============================*/
 
@@ -181,7 +185,6 @@ CONT_ELECTRICAL_STATE_TYPE_s CONT_GetContactorFeedback(CONT_NAMES_e contactor) {
     return measuredContactorState;
 }
 
-
 STD_RETURN_TYPE_e CONT_AcquireContactorFeedbacks(void) {
     STD_RETURN_TYPE_e retVal = E_NOT_OK;
     taskENTER_CRITICAL();
@@ -224,6 +227,49 @@ STD_RETURN_TYPE_e CONT_SetContactorState(CONT_NAMES_e contactor, CONT_ELECTRICAL
     return retVal;
 }
 
+STD_RETURN_TYPE_e CONT_SetContactorPowerSupply(uint8_t enabled) {
+	STD_RETURN_TYPE_e retVal = E_NOT_OK;
+
+	if (enabled) {
+		/* To reset the TPS26630 eFuse check if the status pin is show
+		 * FLT (active low), if so shutdown the PSU then re-enable to
+		 * clear the fault
+		 */
+		taskENTER_CRITICAL();
+		if (IO_ReadPin(cont_contactor_efuse.status_pin) == IO_PIN_RESET
+		 && IO_ReadPin(cont_contactor_efuse.reset_pin)  == IO_PIN_SET ) {
+			IO_WritePin(cont_contactor_efuse.reset_pin, IO_PIN_RESET);
+
+			/* Small delay to bring up PSU */
+			vTaskDelay( 10 );
+		}
+
+		IO_WritePin(cont_contactor_efuse.reset_pin, IO_PIN_SET);
+
+		/* Check FLT input to see if the fault has cleared
+		 *
+		 */
+		if (IO_ReadPin(cont_contactor_efuse.status_pin) == IO_PIN_SET) {
+			retVal = E_OK;
+		}
+		taskEXIT_CRITICAL();
+	} else {
+		taskENTER_CRITICAL();
+		if (IO_ReadPin(cont_contactor_efuse.reset_pin) == IO_PIN_SET) {
+			IO_WritePin(cont_contactor_efuse.reset_pin, IO_PIN_RESET);
+
+			/* Small delay to bring down PSU */
+			vTaskDelay( 10 );
+		}
+
+		if (IO_ReadPin(cont_contactor_efuse.status_pin) == IO_PIN_RESET) {
+			retVal = E_OK;
+		}
+		taskEXIT_CRITICAL();
+	}
+
+	return retVal;
+}
 
 STD_RETURN_TYPE_e CONT_SwitchAllContactorsOff(void) {
     STD_RETURN_TYPE_e retVal = E_NOT_OK;
@@ -355,7 +401,7 @@ CONT_RETURN_TYPE_e CONT_SetStateRequest(CONT_STATE_REQUEST_e statereq) {
  * @return  result of the state request that was made, taken from (type: CONT_RETURN_TYPE_e)
  */
 static CONT_RETURN_TYPE_e CONT_CheckStateRequest(CONT_STATE_REQUEST_e statereq) {
-    if (statereq == CONT_STATE_ERROR_REQUEST) {
+    if (statereq == CONT_STATE_ERROR_REQUEST || statereq == CONT_STATE_TRIPPED_REQUEST) {
         return CONT_OK;
     }
 
@@ -453,6 +499,7 @@ void CONT_Trigger(void) {
 
             CONT_SAVELASTSTATES();
             CONT_OPENALLCONTACTORS();
+			CONT_ENABLECONTACTORPOWER();
 
             cont_state.timer = CONT_STATEMACH_SHORTTIME_MS;
             cont_state.state = CONT_STATEMACH_INITIALIZED;
@@ -648,6 +695,13 @@ void CONT_Trigger(void) {
                 cont_state.substate = CONT_ENTRY;
                 break;
             }
+            if (statereq == CONT_STATE_TRIPPED_REQUEST) {
+				CONT_SAVELASTSTATES();
+				cont_state.timer = CONT_STATEMACH_SHORTTIME_MS;
+				cont_state.state = CONT_STATEMACH_TRIPPED;
+				cont_state.substate = CONT_ENTRY;
+				break;
+			}
             if (statereq == CONT_STATE_STANDBY_REQUEST) {
                 CONT_SAVELASTSTATES();
                 cont_state.timer = CONT_STATEMACH_SHORTTIME_MS;
@@ -760,6 +814,44 @@ void CONT_Trigger(void) {
 
 #endif /* BS_SEPARATE_POWERLINES == 1 */
             break;
+
+		/****************************TRIPPED***********************************/
+		case CONT_STATEMACH_TRIPPED:
+			CONT_SAVELASTSTATES();
+
+			/* first error process */
+			if (cont_state.substate == CONT_ENTRY) {
+				cont_state.OscillationCounter = CONT_OSCILLATION_LIMIT;
+
+				/* Contactor power has been tripped, thus all contactors have lost
+				 * power and must be switched off before energising otherwise
+				 * inrush current will trip the eFuse again.
+				 */
+				CONT_OPENALLCONTACTORS();
+
+				cont_state.timer = CONT_DELAY_BETWEEN_OPENING_CONTACTORS_MS;
+	            cont_state.substate = CONT_TRIPPED;
+				break;
+			} else if (cont_state.substate == CONT_TRIPPED) {
+				/* Check if eFuse is tripped */
+				CONT_CheckContactorEFuse(CONT_POWERLINE_NORMAL);
+				/* when process done, look for requests */
+				statereq = CONT_TransferStateRequest();
+				if (statereq == CONT_STATE_TRIPPED_REQUEST) {
+					/* we stay already in requested state, nothing to do */
+				} else if (statereq == CONT_STATE_INIT_REQUEST) {
+					CONT_SAVELASTSTATES();
+					cont_state.timer = CONT_STATEMACH_SHORTTIME_MS;
+					cont_state.state = CONT_STATEMACH_INITIALIZATION;
+					cont_state.substate = CONT_ENTRY;
+				} else if (statereq == CONT_STATE_NO_REQUEST) {
+					/* no actual request pending */
+				} else {
+					cont_state.ErrRequestCounter++; /* illegal request pending */
+				}
+				break;
+			}
+			break;
 
         /****************************ERROR*************************************/
         case CONT_STATEMACH_ERROR:

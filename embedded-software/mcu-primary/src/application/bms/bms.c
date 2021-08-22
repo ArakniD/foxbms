@@ -1300,6 +1300,7 @@ static STD_RETURN_TYPE_e BMS_CheckAnyErrorFlagSet(void) {
         error_flags.charge_precharge          == 1 ||
         error_flags.fuse_state_normal         == 1 ||
         error_flags.fuse_state_charge         == 1 ||
+		error_flags.fuse_state_contactors     == 1 ||
         error_flags.interlock                 == 1 ||
         error_flags.crc_error                 == 1 ||
         error_flags.mux_error                 == 1 ||

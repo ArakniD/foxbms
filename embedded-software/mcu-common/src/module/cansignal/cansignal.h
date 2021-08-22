@@ -69,6 +69,7 @@
  */
 typedef struct {
     uint8_t periodic_enable;                   /*!< defines if periodic transmit and receive should run  */
+    uint8_t isolation_monitor_present;		   /*!< defines if the isolation monitor is present */
     uint8_t current_sensor_present;            /*!< defines if a current sensor is detected  */
     uint8_t current_sensor_cc_present;         /*!< defines if a CC info is being sent  */
 } CANS_STATE_s;
@@ -89,6 +90,7 @@ extern void CANS_Init(void);
 extern void CANS_MainFunction(void);
 
 extern void CANS_Enable_Periodic(uint8_t command);
+extern uint8_t CANS_IsIsolationMonitorPresent(void);
 extern uint8_t CANS_IsCurrentSensorPresent(void);
 extern uint8_t CANS_IsCurrentSensorCCPresent(void);
 

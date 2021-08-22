@@ -67,7 +67,7 @@
  *
  * this value is extendible but limitation is done due to RAM consumption and performance
  */
-#define DATA_MAX_BLOCK_NR                25        /* max 25 Blocks currently supported*/
+#define DATA_MAX_BLOCK_NR                26        /* max 25 Blocks currently supported*/
 
 /**
  * @brief data block identification number
@@ -98,6 +98,7 @@ typedef enum {
     DATA_BLOCK_22       = 22,
     DATA_BLOCK_23       = 23,
     DATA_BLOCK_24       = 24,
+	DATA_BLOCK_25		= 25,
     DATA_BLOCK_MAX      = DATA_MAX_BLOCK_NR,
 } DATA_BLOCK_ID_TYPE_e;
 
@@ -169,7 +170,8 @@ typedef struct {
 #define     DATA_BLOCK_ID_SYSTEMSTATE                   DATA_BLOCK_21
 #define     DATA_BLOCK_ID_SOF                           DATA_BLOCK_22
 #define     DATA_BLOCK_ID_ALLGPIOVOLTAGE                DATA_BLOCK_23
-#define     DATA_BLOCK_ID_CONT_SOH                       DATA_BLOCK_24
+#define     DATA_BLOCK_ID_CONT_SOH                      DATA_BLOCK_24
+#define		DATA_BLOCK_ID_ISO_SIM100					DATA_BLOCK_25
 
 /**
  * data block struct of cell voltage
@@ -379,6 +381,43 @@ typedef struct {
     uint8_t state;
 } DATA_BLOCK_MINMAX_s;
 
+/**
+ * data block struct of sim 100 measurement
+ * DATA_BLOCK_ID_ISO_SIM100
+ */
+typedef struct {
+	 /* Timestamp info needs to be at the beginning. Automatically written on DB_WriteBlock */
+	uint32_t timestamp;             	/*!< timestamp of database entry                                    */
+	uint32_t previous_timestamp;    	/*!< timestamp of last database entry                               */
+	uint8_t  valid;                  	/*!< 0 -> valid, 1 -> resistance unreliable                         */
+	uint8_t	 isolation_bits;
+	uint8_t  error_bits;
+	uint16_t resistance_positive_kOhm;  	/*!< insulation resistance measured in kOhm                         */
+	uint16_t resistance_negative_kOhm;  	/*!< insulation resistance measured in kOhm                         */
+	uint16_t capacitance_positive_nF;		/*!< capacitance measured in nF stored in positive to chases        */
+	uint16_t capacitance_negative_nF;		/*!< capacitance measured in nF stored in positive to chassis       */
+	uint16_t voltage_battery;				/*!< battery voltage measured                                       */
+	uint16_t voltage_battery_max;
+	uint32_t voltage_positive_hr;			/*!< high resolution positive voltage                               */
+	uint32_t voltage_negative_hr;			/*!< high resolution negative voltage                               */
+	uint32_t voltage_positive;				/*!< positive voltage                               */
+	uint32_t voltage_negative;				/*!< negative voltage                               */
+	uint8_t resistance_positive_kOhm_un;   /*!< insulation resistance measured in kOhm uncertainty                        */
+	uint8_t resistance_negative_kOhm_un;   /*!< insulation resistance measured in kOhm uncertainty                        */
+	uint8_t capacitance_positive_nF_un;		/*!< capacitance measured in nF stored in positive to chassis uncertainty        */
+	uint8_t capacitance_negative_nF_un;		/*!< capacitance measured in nF stored in positive to chassis uncertainty      */
+	uint8_t voltage_battery_un;				/*!< battery voltage measured uncertainty                                      */
+	uint8_t voltage_battery_max_un;
+	uint8_t voltage_positive_un;			/*!< high resolution positive voltage uncertainty                              */
+	uint8_t voltage_negative_un;			/*!< high resolution negative voltage uncertainty                              */
+	uint8_t voltage_positive_hr_un;			/*!< high resolution positive voltage uncertainty                              */
+	uint8_t voltage_negative_hr_un;			/*!< high resolution negative voltage uncertainty                              */
+	uint32_t voltage_max_working;
+	int32_t	 temperature;
+	uint8_t  part_name[18];				/*!< Isolation Monitor Part name                                    */
+	uint8_t  serial_number[18];			/*!< Isolation Monitor Serial Number                                */
+	uint8_t  version[14];				/*!< Isolation Monitor Version                                      */
+} DATA_BLOCK_ISOM_SIM100_s;
 
 /**
  * data block struct of isometer measurement
@@ -389,9 +428,8 @@ typedef struct {
     uint32_t previous_timestamp;    /*!< timestamp of last database entry           */
     uint8_t valid;                  /*!< 0 -> valid, 1 -> resistance unreliable                             */
     uint8_t state;                  /*!< 0 -> resistance/measurement OK , 1 -> resistance too low or error  */
-    uint32_t resistance_kOhm;       /*!< insulation resistance measured in kOhm                             */
+    uint32_t resistance_kOhm;       /*!< insulation resistance measured in kOhm    */
 } DATA_BLOCK_ISOMETER_s;
-
 
 /**
  * data block struct of ltc device parameter
@@ -444,6 +482,7 @@ typedef struct {
     uint8_t mux_error;                               /*!< 0 -> no error, 1 -> error        */
     uint8_t spi_error;                               /*!< 0 -> no error, 1 -> error        */
     uint8_t insulation_error;                        /*!< 0 -> no error, 1 -> error        */
+    uint8_t fuse_state_contactors;					 /*!< 0 -> fuse ok,  1 -> fuse tripped */
     uint8_t fuse_state_normal;                       /*!< 0 -> fuse ok,  1 -> fuse tripped */
     uint8_t fuse_state_charge;                       /*!< 0 -> fuse ok,  1 -> fuse tripped */
     uint8_t open_wire;                               /*!< 0 -> no error, 1 -> error        */

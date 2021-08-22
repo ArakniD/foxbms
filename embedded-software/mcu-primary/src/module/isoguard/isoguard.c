@@ -60,6 +60,7 @@
 #include "database.h"
 #include "diag.h"
 #include "ir155.h"
+#include "sim100.h"
 
 #if BUILD_MODULE_ENABLE_ISOGUARD == 1
 /*================== Macros and Definitions ===============================*/
@@ -107,6 +108,13 @@ void ISO_Init(void) {
 
     iso_state = ISO_STATE_INITIALIZED;
 #endif
+#ifdef ISO_SIM100_ENABLE
+    /* Initialize Software-Module */
+    SIM100_Init(ISO_CYCLE_TIME);
+
+    iso_state = ISO_STATE_INITIALIZED;
+#endif
+
 }
 
 
@@ -129,6 +137,18 @@ void ISO_ReInit(void) {
 
     /* Init and enable timer module and Isometer*/
     ISO_Init();
+#endif
+#ifdef ISO_SIM100_ENABLE
+    iso_state = ISO_STATE_UNINITIALIZED;
+
+	/* DeInit Software-Modul */
+	SIM100_DeInit();
+
+	/* Wait 1ms */
+	OS_taskDelay(1);
+
+	/* Init and enable timer module and Isometer*/
+	ISO_Init();
 #endif
 }
 
@@ -192,6 +212,55 @@ void ISO_MeasureInsulation(void) {
 
     /* Store data in database */
     DB_WriteBlock(&ISO_measData, DATA_BLOCK_ID_ISOGUARD);
+#endif
+#ifdef ISO_SIM100_ENABLE
+    /* Do not continue if ISOGUARD module is still uninitialized */
+	if (iso_state == ISO_STATE_UNINITIALIZED) {
+		return;
+	}
+	STD_RETURN_TYPE_e retVal = E_NOT_OK;
+	STD_RETURN_TYPE_e state = E_NOT_OK;
+
+	static DATA_BLOCK_ISOMETER_s ISO_measData = {  /* database structure */
+			.timestamp 					= 0,
+			.previous_timestamp 		= 0,
+			.valid                      = 1,
+			.state                      = 1,
+			.resistance_kOhm   			= 0,
+	};
+
+	retVal = SIM100_MeasureResistance(&state, &ISO_measData.resistance_kOhm);
+
+	/* Set valid data based on return from Measure routine */
+	if (retVal == E_OK){
+		ISO_measData.valid = 0;		/* Data is valid */
+	} else {
+		ISO_measData.valid = 1;		/* Invalid data */
+	}
+	/* Set state valid/invalid based on resistance threshold */
+	if (state == E_OK && ISO_measData.resistance_kOhm > ISO_RESISTANCE_THRESHOLD_kOhm ) {
+		ISO_measData.state = 0;     /* Good resistance measured */
+	} else {
+		ISO_measData.state = 1;     /* Invalid resistance measured or error occurred; */
+	}
+
+	/* Set measurement result invalid if Pin OHKS detects an error */
+	if (ISO_measData.valid == 0 && ISO_measData.state == 1) {
+		/* Error if PIN set or invalid insulation detected */
+		DIAG_Handler(DIAG_CH_INSULATION_ERROR, DIAG_EVENT_NOK, 0);
+	} else if (ISO_measData.valid == 0 && ISO_measData.state == 0) {
+		/* Measurement okay */
+		DIAG_Handler(DIAG_CH_INSULATION_ERROR, DIAG_EVENT_OK, 0);
+	} else {
+		/* Do nothing, Pin == okay, but measurement invalid */
+	}
+
+	ISO_measData.previous_timestamp = ISO_measData.timestamp;
+	ISO_measData.timestamp = OS_getOSSysTick();
+
+	/* Store data in database */
+	DB_WriteBlock(&ISO_measData, DATA_BLOCK_ID_ISOGUARD);
+
 #endif
 }
 #endif

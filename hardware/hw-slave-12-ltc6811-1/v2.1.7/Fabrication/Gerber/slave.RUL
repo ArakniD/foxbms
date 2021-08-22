@@ -1,0 +1,13 @@
+DRC Rules Export File for PCB: C:\sandbox\github\foxBMS\hardware\hw-slave-12-ltc6811-1\v2.1.7\Sources\slave.PcbDoc
+RuleKind=MinimumAnnularRing|RuleName=MinimumAnnularRing|Scope=Board|Minimum=3.94
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=2.00
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion_VIAs|Scope=Board|Minimum=-393.70
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=3.94
+RuleKind=Width|RuleName=SDRAM Impedance Control|Scope=Board|Minimum=3.88
+RuleKind=Clearance|RuleName=OuterLayers|Scope=Board|Minimum=5.91
+RuleKind=Clearance|RuleName=InnerLayers|Scope=Board|Minimum=7.87
+RuleKind=Clearance|RuleName=PolygonClear|Scope=Board|Minimum=5.91
+RuleKind=Clearance|RuleName=PolygonOverlay|Scope=Board|Minimum=5.91
+RuleKind=Clearance|RuleName=OverlayClear|Scope=Board|Minimum=7.87
+RuleKind=Clearance|RuleName=DP Clear|Scope=Board|Minimum=5.91
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0

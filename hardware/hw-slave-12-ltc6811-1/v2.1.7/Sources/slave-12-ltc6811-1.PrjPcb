@@ -569,60 +569,111 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
+[Document32]
+DocumentPath=slave.OutJob
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document33]
+DocumentPath=..\..\..\library\master.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document34]
+DocumentPath=slave-020107.SCHLIB
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=PAJENXJQ
+
 [ProjectVariant1]
 UniqueID=1BC06EA7-82EA-41F5-BD13-16703F83120B
 Description=default
 AllowFabrication=0
 ParameterCount=0
 VariationCount=48
-Variation1=Designator=C902|UniqueId=\IPPXJKGT\XWMPRYWB|Kind=1|AlternatePart= 
-Variation2=Designator=C914|UniqueId=\IPPXJKGT\PLJBDXHN|Kind=1|AlternatePart= 
-Variation3=Designator=C910|UniqueId=\IPPXJKGT\GAOEJXLG|Kind=1|AlternatePart= 
-Variation4=Designator=C906|UniqueId=\IPPXJKGT\GULFVLVU|Kind=1|AlternatePart= 
-Variation5=Designator=R1217|UniqueId=\FHDDMPDD\CPRRMLEU|Kind=1|AlternatePart= 
-Variation6=Designator=R1213|UniqueId=\FHDDMPDD\XDURIVRU|Kind=1|AlternatePart= 
-Variation7=Designator=R1211|UniqueId=\FHDDMPDD\DYJUVEQG|Kind=1|AlternatePart= 
-Variation8=Designator=R1209|UniqueId=\FHDDMPDD\RELOOAXR|Kind=1|AlternatePart= 
-Variation9=Designator=R1206|UniqueId=\FHDDMPDD\HAOPGTQC|Kind=1|AlternatePart= 
-Variation10=Designator=C918|UniqueId=\IPPXJKGT\SPLDTYOF|Kind=1|AlternatePart= 
-Variation11=Designator=C922|UniqueId=\IPPXJKGT\BCBOQQWT|Kind=1|AlternatePart= 
-Variation12=Designator=C903|UniqueId=\IPPXJKGT\EDDXLTUS|Kind=1|AlternatePart= 
-Variation13=Designator=C907|UniqueId=\IPPXJKGT\QUIAHFUQ|Kind=1|AlternatePart= 
-Variation14=Designator=C911|UniqueId=\IPPXJKGT\AVVXOMRT|Kind=1|AlternatePart= 
-Variation15=Designator=C915|UniqueId=\IPPXJKGT\OPRTGJYY|Kind=1|AlternatePart= 
-Variation16=Designator=C919|UniqueId=\IPPXJKGT\VSVDOAHV|Kind=1|AlternatePart= 
-Variation17=Designator=C923|UniqueId=\IPPXJKGT\IJHJPFYF|Kind=1|AlternatePart= 
-Variation18=Designator=C1402|UniqueId=\UNPGCEEF\FJNEYUSP|Kind=1|AlternatePart= 
-Variation19=Designator=C1406|UniqueId=\UNPGCEEF\YIHWHANG|Kind=1|AlternatePart= 
-Variation20=Designator=C1410|UniqueId=\UNPGCEEF\IPHHFCSU|Kind=1|AlternatePart= 
-Variation21=Designator=C1414|UniqueId=\UNPGCEEF\ONVGBVRE|Kind=1|AlternatePart= 
-Variation22=Designator=C1418|UniqueId=\UNPGCEEF\GEVWKKWI|Kind=1|AlternatePart= 
-Variation23=Designator=C1422|UniqueId=\UNPGCEEF\HESJXJVH|Kind=1|AlternatePart= 
-Variation24=Designator=C1423|UniqueId=\UNPGCEEF\MWPDMXMI|Kind=1|AlternatePart= 
-Variation25=Designator=C1419|UniqueId=\UNPGCEEF\QDNQMFYM|Kind=1|AlternatePart= 
-Variation26=Designator=C1415|UniqueId=\UNPGCEEF\JBSBXCOW|Kind=1|AlternatePart= 
-Variation27=Designator=C1411|UniqueId=\UNPGCEEF\KLWFBVIB|Kind=1|AlternatePart= 
-Variation28=Designator=C1407|UniqueId=\UNPGCEEF\GYVNMKUM|Kind=1|AlternatePart= 
-Variation29=Designator=C1403|UniqueId=\UNPGCEEF\ONNQKSOB|Kind=1|AlternatePart= 
-Variation30=Designator=R1703|UniqueId=\KYINACVK\NQTVLCGM|Kind=1|AlternatePart= 
-Variation31=Designator=R1706|UniqueId=\KYINACVK\QOBOJYFV|Kind=1|AlternatePart= 
-Variation32=Designator=R1709|UniqueId=\KYINACVK\XJIPMCLS|Kind=1|AlternatePart= 
-Variation33=Designator=R1711|UniqueId=\KYINACVK\GPUDVIEB|Kind=1|AlternatePart= 
-Variation34=Designator=R1713|UniqueId=\KYINACVK\COSJLUEQ|Kind=1|AlternatePart= 
-Variation35=Designator=R1717|UniqueId=\KYINACVK\DRVINHYF|Kind=1|AlternatePart= 
-Variation36=Designator=R503|UniqueId=\KDJPDGIV\XSCSGRHU|Kind=1|AlternatePart= 
-Variation37=Designator=SJ200|UniqueId=\XBYPFDUL\TPREYXTJ|Kind=1|AlternatePart= 
-Variation38=Designator=SJ201|UniqueId=\XBYPFDUL\TMIEXJPD|Kind=1|AlternatePart= 
-Variation39=Designator=R1205|UniqueId=\FHDDMPDD\FCDANIBD|Kind=1|AlternatePart= 
-Variation40=Designator=X500|UniqueId=\KDJPDGIV\MYBDRUIL|Kind=1|AlternatePart= 
-Variation41=Designator=R609|UniqueId=\CWKIAOOX\XWYFOMYY|Kind=1|AlternatePart= 
-Variation42=Designator=R1310|UniqueId=\MHSJRSJE\RBJFNIBX|Kind=1|AlternatePart= 
-Variation43=Designator=R1311|UniqueId=\MHSJRSJE\MYVHRXMY|Kind=1|AlternatePart= 
-Variation44=Designator=R1510|UniqueId=\LPOKVVAQ\GPKXKIVE|Kind=1|AlternatePart= 
-Variation45=Designator=R1100|UniqueId=\JOMUKMUD\AHHQJROK|Kind=1|AlternatePart= 
-Variation46=Designator=R1600|UniqueId=\QVVRSYKH\BGNPHYHL|Kind=1|AlternatePart= 
-Variation47=Designator=R1817|UniqueId=\JWUHGFBQ\JOFBBPDF|Kind=1|AlternatePart= 
-Variation48=Designator=R1819|UniqueId=\JWUHGFBQ\MHLIKYVB|Kind=1|AlternatePart= 
+Variation1=Designator=C1302-1|UniqueId=\IPPXJKGT\XWMPRYWB|Kind=1|AlternatePart= 
+Variation2=Designator=C1314-1|UniqueId=\IPPXJKGT\PLJBDXHN|Kind=1|AlternatePart= 
+Variation3=Designator=C1310-1|UniqueId=\IPPXJKGT\GAOEJXLG|Kind=1|AlternatePart= 
+Variation4=Designator=C1306-1|UniqueId=\IPPXJKGT\GULFVLVU|Kind=1|AlternatePart= 
+Variation5=Designator=R1418-1|UniqueId=\FHDDMPDD\CPRRMLEU|Kind=1|AlternatePart= 
+Variation6=Designator=R1414-1|UniqueId=\FHDDMPDD\XDURIVRU|Kind=1|AlternatePart= 
+Variation7=Designator=R1412-1|UniqueId=\FHDDMPDD\DYJUVEQG|Kind=1|AlternatePart= 
+Variation8=Designator=R1409-1|UniqueId=\FHDDMPDD\RELOOAXR|Kind=1|AlternatePart= 
+Variation9=Designator=R1405-1|UniqueId=\FHDDMPDD\HAOPGTQC|Kind=1|AlternatePart= 
+Variation10=Designator=C1318-1|UniqueId=\IPPXJKGT\SPLDTYOF|Kind=1|AlternatePart= 
+Variation11=Designator=C1322-1|UniqueId=\IPPXJKGT\BCBOQQWT|Kind=1|AlternatePart= 
+Variation12=Designator=C1303-1|UniqueId=\IPPXJKGT\EDDXLTUS|Kind=1|AlternatePart= 
+Variation13=Designator=C1307-1|UniqueId=\IPPXJKGT\QUIAHFUQ|Kind=1|AlternatePart= 
+Variation14=Designator=C1311-1|UniqueId=\IPPXJKGT\AVVXOMRT|Kind=1|AlternatePart= 
+Variation15=Designator=C1315-1|UniqueId=\IPPXJKGT\OPRTGJYY|Kind=1|AlternatePart= 
+Variation16=Designator=C1319-1|UniqueId=\IPPXJKGT\VSVDOAHV|Kind=1|AlternatePart= 
+Variation17=Designator=C1323-1|UniqueId=\IPPXJKGT\IJHJPFYF|Kind=1|AlternatePart= 
+Variation18=Designator=C1302-2|UniqueId=\UNPGCEEF\FJNEYUSP|Kind=1|AlternatePart= 
+Variation19=Designator=C1306-2|UniqueId=\UNPGCEEF\YIHWHANG|Kind=1|AlternatePart= 
+Variation20=Designator=C1310-2|UniqueId=\UNPGCEEF\IPHHFCSU|Kind=1|AlternatePart= 
+Variation21=Designator=C1314-2|UniqueId=\UNPGCEEF\ONVGBVRE|Kind=1|AlternatePart= 
+Variation22=Designator=C1318-2|UniqueId=\UNPGCEEF\GEVWKKWI|Kind=1|AlternatePart= 
+Variation23=Designator=C1322-2|UniqueId=\UNPGCEEF\HESJXJVH|Kind=1|AlternatePart= 
+Variation24=Designator=C1323-2|UniqueId=\UNPGCEEF\MWPDMXMI|Kind=1|AlternatePart= 
+Variation25=Designator=C1319-2|UniqueId=\UNPGCEEF\QDNQMFYM|Kind=1|AlternatePart= 
+Variation26=Designator=C1315-2|UniqueId=\UNPGCEEF\JBSBXCOW|Kind=1|AlternatePart= 
+Variation27=Designator=C1311-2|UniqueId=\UNPGCEEF\KLWFBVIB|Kind=1|AlternatePart= 
+Variation28=Designator=C1307-2|UniqueId=\UNPGCEEF\GYVNMKUM|Kind=1|AlternatePart= 
+Variation29=Designator=C1303-2|UniqueId=\UNPGCEEF\ONNQKSOB|Kind=1|AlternatePart= 
+Variation30=Designator=R1402-2|UniqueId=\KYINACVK\NQTVLCGM|Kind=1|AlternatePart= 
+Variation31=Designator=R1405-2|UniqueId=\KYINACVK\QOBOJYFV|Kind=1|AlternatePart= 
+Variation32=Designator=R1409-2|UniqueId=\KYINACVK\XJIPMCLS|Kind=1|AlternatePart= 
+Variation33=Designator=R1412-2|UniqueId=\KYINACVK\GPUDVIEB|Kind=1|AlternatePart= 
+Variation34=Designator=R1414-2|UniqueId=\KYINACVK\COSJLUEQ|Kind=1|AlternatePart= 
+Variation35=Designator=R1418-2|UniqueId=\KYINACVK\DRVINHYF|Kind=1|AlternatePart= 
+Variation36=Designator=R903|UniqueId=\KDJPDGIV\XSCSGRHU|Kind=1|AlternatePart= 
+Variation37=Designator=SJ300|UniqueId=\XBYPFDUL\TPREYXTJ|Kind=1|AlternatePart= 
+Variation38=Designator=SJ301|UniqueId=\XBYPFDUL\TMIEXJPD|Kind=1|AlternatePart= 
+Variation39=Designator=R1403-1|UniqueId=\FHDDMPDD\FCDANIBD|Kind=1|AlternatePart= 
+Variation40=Designator=X900|UniqueId=\KDJPDGIV\MYBDRUIL|Kind=1|AlternatePart= 
+Variation41=Designator=R601-1|UniqueId=\CWKIAOOX\XWYFOMYY|Kind=1|AlternatePart= 
+Variation42=Designator=R117-1|UniqueId=\MHSJRSJE\RBJFNIBX|Kind=1|AlternatePart= 
+Variation43=Designator=R119-1|UniqueId=\MHSJRSJE\MYVHRXMY|Kind=1|AlternatePart= 
+Variation44=Designator=R601-2|UniqueId=\LPOKVVAQ\GPKXKIVE|Kind=1|AlternatePart= 
+Variation45=Designator=R800-1|UniqueId=\JOMUKMUD\AHHQJROK|Kind=1|AlternatePart= 
+Variation46=Designator=R800-2|UniqueId=\QVVRSYKH\BGNPHYHL|Kind=1|AlternatePart= 
+Variation47=Designator=R117-2|UniqueId=\JWUHGFBQ\JOFBBPDF|Kind=1|AlternatePart= 
+Variation48=Designator=R119-2|UniqueId=\JWUHGFBQ\MHLIKYVB|Kind=1|AlternatePart= 
 ParamVariationCount=0
 
 [ProjectVariant2]
@@ -631,499 +682,579 @@ Description=automotive
 AllowFabrication=0
 ParameterCount=0
 VariationCount=60
-Variation1=Designator=C902|UniqueId=\IPPXJKGT\XWMPRYWB|Kind=1|AlternatePart= 
-Variation2=Designator=C914|UniqueId=\IPPXJKGT\PLJBDXHN|Kind=1|AlternatePart= 
-Variation3=Designator=C910|UniqueId=\IPPXJKGT\GAOEJXLG|Kind=1|AlternatePart= 
-Variation4=Designator=C906|UniqueId=\IPPXJKGT\GULFVLVU|Kind=1|AlternatePart= 
-Variation5=Designator=R1217|UniqueId=\FHDDMPDD\CPRRMLEU|Kind=1|AlternatePart= 
-Variation6=Designator=R1213|UniqueId=\FHDDMPDD\XDURIVRU|Kind=1|AlternatePart= 
-Variation7=Designator=R1211|UniqueId=\FHDDMPDD\DYJUVEQG|Kind=1|AlternatePart= 
-Variation8=Designator=R1209|UniqueId=\FHDDMPDD\RELOOAXR|Kind=1|AlternatePart= 
-Variation9=Designator=R1206|UniqueId=\FHDDMPDD\HAOPGTQC|Kind=1|AlternatePart= 
-Variation10=Designator=C918|UniqueId=\IPPXJKGT\SPLDTYOF|Kind=1|AlternatePart= 
-Variation11=Designator=C922|UniqueId=\IPPXJKGT\BCBOQQWT|Kind=1|AlternatePart= 
-Variation12=Designator=C903|UniqueId=\IPPXJKGT\EDDXLTUS|Kind=1|AlternatePart= 
-Variation13=Designator=C907|UniqueId=\IPPXJKGT\QUIAHFUQ|Kind=1|AlternatePart= 
-Variation14=Designator=C911|UniqueId=\IPPXJKGT\AVVXOMRT|Kind=1|AlternatePart= 
-Variation15=Designator=C915|UniqueId=\IPPXJKGT\OPRTGJYY|Kind=1|AlternatePart= 
-Variation16=Designator=C919|UniqueId=\IPPXJKGT\VSVDOAHV|Kind=1|AlternatePart= 
-Variation17=Designator=C923|UniqueId=\IPPXJKGT\IJHJPFYF|Kind=1|AlternatePart= 
-Variation18=Designator=C1402|UniqueId=\UNPGCEEF\FJNEYUSP|Kind=1|AlternatePart= 
-Variation19=Designator=C1406|UniqueId=\UNPGCEEF\YIHWHANG|Kind=1|AlternatePart= 
-Variation20=Designator=C1410|UniqueId=\UNPGCEEF\IPHHFCSU|Kind=1|AlternatePart= 
-Variation21=Designator=C1414|UniqueId=\UNPGCEEF\ONVGBVRE|Kind=1|AlternatePart= 
-Variation22=Designator=C1418|UniqueId=\UNPGCEEF\GEVWKKWI|Kind=1|AlternatePart= 
-Variation23=Designator=C1422|UniqueId=\UNPGCEEF\HESJXJVH|Kind=1|AlternatePart= 
-Variation24=Designator=C1423|UniqueId=\UNPGCEEF\MWPDMXMI|Kind=1|AlternatePart= 
-Variation25=Designator=C1419|UniqueId=\UNPGCEEF\QDNQMFYM|Kind=1|AlternatePart= 
-Variation26=Designator=C1415|UniqueId=\UNPGCEEF\JBSBXCOW|Kind=1|AlternatePart= 
-Variation27=Designator=C1411|UniqueId=\UNPGCEEF\KLWFBVIB|Kind=1|AlternatePart= 
-Variation28=Designator=C1407|UniqueId=\UNPGCEEF\GYVNMKUM|Kind=1|AlternatePart= 
-Variation29=Designator=C1403|UniqueId=\UNPGCEEF\ONNQKSOB|Kind=1|AlternatePart= 
-Variation30=Designator=R1703|UniqueId=\KYINACVK\NQTVLCGM|Kind=1|AlternatePart= 
-Variation31=Designator=R1706|UniqueId=\KYINACVK\QOBOJYFV|Kind=1|AlternatePart= 
-Variation32=Designator=R1709|UniqueId=\KYINACVK\XJIPMCLS|Kind=1|AlternatePart= 
-Variation33=Designator=R1711|UniqueId=\KYINACVK\GPUDVIEB|Kind=1|AlternatePart= 
-Variation34=Designator=R1713|UniqueId=\KYINACVK\COSJLUEQ|Kind=1|AlternatePart= 
-Variation35=Designator=R1717|UniqueId=\KYINACVK\DRVINHYF|Kind=1|AlternatePart= 
-Variation36=Designator=R503|UniqueId=\KDJPDGIV\XSCSGRHU|Kind=1|AlternatePart= 
-Variation37=Designator=SJ200|UniqueId=\XBYPFDUL\TPREYXTJ|Kind=1|AlternatePart= 
-Variation38=Designator=SJ201|UniqueId=\XBYPFDUL\TMIEXJPD|Kind=1|AlternatePart= 
-Variation39=Designator=R1205|UniqueId=\FHDDMPDD\FCDANIBD|Kind=1|AlternatePart= 
-Variation40=Designator=U700|UniqueId=\WGFFHSNI\LOSLXCHA|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+Variation1=Designator=C1302-1|UniqueId=\IPPXJKGT\XWMPRYWB|Kind=1|AlternatePart= 
+Variation2=Designator=C1314-1|UniqueId=\IPPXJKGT\PLJBDXHN|Kind=1|AlternatePart= 
+Variation3=Designator=C1310-1|UniqueId=\IPPXJKGT\GAOEJXLG|Kind=1|AlternatePart= 
+Variation4=Designator=C1306-1|UniqueId=\IPPXJKGT\GULFVLVU|Kind=1|AlternatePart= 
+Variation5=Designator=R1418-1|UniqueId=\FHDDMPDD\CPRRMLEU|Kind=1|AlternatePart= 
+Variation6=Designator=R1414-1|UniqueId=\FHDDMPDD\XDURIVRU|Kind=1|AlternatePart= 
+Variation7=Designator=R1412-1|UniqueId=\FHDDMPDD\DYJUVEQG|Kind=1|AlternatePart= 
+Variation8=Designator=R1409-1|UniqueId=\FHDDMPDD\RELOOAXR|Kind=1|AlternatePart= 
+Variation9=Designator=R1405-1|UniqueId=\FHDDMPDD\HAOPGTQC|Kind=1|AlternatePart= 
+Variation10=Designator=C1318-1|UniqueId=\IPPXJKGT\SPLDTYOF|Kind=1|AlternatePart= 
+Variation11=Designator=C1322-1|UniqueId=\IPPXJKGT\BCBOQQWT|Kind=1|AlternatePart= 
+Variation12=Designator=C1303-1|UniqueId=\IPPXJKGT\EDDXLTUS|Kind=1|AlternatePart= 
+Variation13=Designator=C1307-1|UniqueId=\IPPXJKGT\QUIAHFUQ|Kind=1|AlternatePart= 
+Variation14=Designator=C1311-1|UniqueId=\IPPXJKGT\AVVXOMRT|Kind=1|AlternatePart= 
+Variation15=Designator=C1315-1|UniqueId=\IPPXJKGT\OPRTGJYY|Kind=1|AlternatePart= 
+Variation16=Designator=C1319-1|UniqueId=\IPPXJKGT\VSVDOAHV|Kind=1|AlternatePart= 
+Variation17=Designator=C1323-1|UniqueId=\IPPXJKGT\IJHJPFYF|Kind=1|AlternatePart= 
+Variation18=Designator=C1302-2|UniqueId=\UNPGCEEF\FJNEYUSP|Kind=1|AlternatePart= 
+Variation19=Designator=C1306-2|UniqueId=\UNPGCEEF\YIHWHANG|Kind=1|AlternatePart= 
+Variation20=Designator=C1310-2|UniqueId=\UNPGCEEF\IPHHFCSU|Kind=1|AlternatePart= 
+Variation21=Designator=C1314-2|UniqueId=\UNPGCEEF\ONVGBVRE|Kind=1|AlternatePart= 
+Variation22=Designator=C1318-2|UniqueId=\UNPGCEEF\GEVWKKWI|Kind=1|AlternatePart= 
+Variation23=Designator=C1322-2|UniqueId=\UNPGCEEF\HESJXJVH|Kind=1|AlternatePart= 
+Variation24=Designator=C1323-2|UniqueId=\UNPGCEEF\MWPDMXMI|Kind=1|AlternatePart= 
+Variation25=Designator=C1319-2|UniqueId=\UNPGCEEF\QDNQMFYM|Kind=1|AlternatePart= 
+Variation26=Designator=C1315-2|UniqueId=\UNPGCEEF\JBSBXCOW|Kind=1|AlternatePart= 
+Variation27=Designator=C1311-2|UniqueId=\UNPGCEEF\KLWFBVIB|Kind=1|AlternatePart= 
+Variation28=Designator=C1307-2|UniqueId=\UNPGCEEF\GYVNMKUM|Kind=1|AlternatePart= 
+Variation29=Designator=C1303-2|UniqueId=\UNPGCEEF\ONNQKSOB|Kind=1|AlternatePart= 
+Variation30=Designator=R1402-2|UniqueId=\KYINACVK\NQTVLCGM|Kind=1|AlternatePart= 
+Variation31=Designator=R1405-2|UniqueId=\KYINACVK\QOBOJYFV|Kind=1|AlternatePart= 
+Variation32=Designator=R1409-2|UniqueId=\KYINACVK\XJIPMCLS|Kind=1|AlternatePart= 
+Variation33=Designator=R1412-2|UniqueId=\KYINACVK\GPUDVIEB|Kind=1|AlternatePart= 
+Variation34=Designator=R1414-2|UniqueId=\KYINACVK\COSJLUEQ|Kind=1|AlternatePart= 
+Variation35=Designator=R1418-2|UniqueId=\KYINACVK\DRVINHYF|Kind=1|AlternatePart= 
+Variation36=Designator=R903|UniqueId=\KDJPDGIV\XSCSGRHU|Kind=1|AlternatePart= 
+Variation37=Designator=SJ300|UniqueId=\XBYPFDUL\TPREYXTJ|Kind=1|AlternatePart= 
+Variation38=Designator=SJ301|UniqueId=\XBYPFDUL\TMIEXJPD|Kind=1|AlternatePart= 
+Variation39=Designator=R1403-1|UniqueId=\FHDDMPDD\FCDANIBD|Kind=1|AlternatePart= 
+Variation40=Designator=U1100|UniqueId=\WGFFHSNI\LOSLXCHA|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation1=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator1=U700
+ParamDesignator1=U1100
 ParamVariation2=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator2=U700
+ParamDesignator2=U1100
 ParamVariation3=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator3=U700
+ParamDesignator3=U1100
 ParamVariation4=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator4=U700
+ParamDesignator4=U1100
 ParamVariation5=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator5=U700
+ParamDesignator5=U1100
 ParamVariation6=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator6=U700
+ParamDesignator6=U1100
 ParamVariation7=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator7=U700
+ParamDesignator7=U1100
 ParamVariation8=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator8=U700
+ParamDesignator8=U1100
 ParamVariation9=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator9=U700
+ParamDesignator9=U1100
 ParamVariation10=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator10=U700
+ParamDesignator10=U1100
 ParamVariation11=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator11=U700
+ParamDesignator11=U1100
 ParamVariation12=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator12=U700
+ParamDesignator12=U1100
 ParamVariation13=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator13=U700
+ParamDesignator13=U1100
 ParamVariation14=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator14=U700
+ParamDesignator14=U1100
 ParamVariation15=ParameterName=PCB3D|VariantValue= 
-ParamDesignator15=U700
+ParamDesignator15=U1100
 ParamVariation16=ParameterName=Pin Info|VariantValue= 
-ParamDesignator16=U700
+ParamDesignator16=U1100
 ParamVariation17=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator17=U700
+ParamDesignator17=U1100
 ParamVariation18=ParameterName=Simulation|VariantValue= 
-ParamDesignator18=U700
-Variation41=Designator=U701|UniqueId=\WGFFHSNI\HPEPGYWY|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator18=U1100
+Variation41=Designator=U1101|UniqueId=\WGFFHSNI\HPEPGYWY|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation19=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator19=U701
+ParamDesignator19=U1101
 ParamVariation20=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator20=U701
+ParamDesignator20=U1101
 ParamVariation21=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator21=U701
+ParamDesignator21=U1101
 ParamVariation22=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator22=U701
+ParamDesignator22=U1101
 ParamVariation23=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator23=U701
+ParamDesignator23=U1101
 ParamVariation24=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator24=U701
+ParamDesignator24=U1101
 ParamVariation25=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator25=U701
+ParamDesignator25=U1101
 ParamVariation26=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator26=U701
+ParamDesignator26=U1101
 ParamVariation27=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator27=U701
+ParamDesignator27=U1101
 ParamVariation28=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator28=U701
+ParamDesignator28=U1101
 ParamVariation29=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator29=U701
+ParamDesignator29=U1101
 ParamVariation30=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator30=U701
+ParamDesignator30=U1101
 ParamVariation31=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator31=U701
+ParamDesignator31=U1101
 ParamVariation32=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator32=U701
+ParamDesignator32=U1101
 ParamVariation33=ParameterName=PCB3D|VariantValue= 
-ParamDesignator33=U701
+ParamDesignator33=U1101
 ParamVariation34=ParameterName=Pin Info|VariantValue= 
-ParamDesignator34=U701
+ParamDesignator34=U1101
 ParamVariation35=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator35=U701
+ParamDesignator35=U1101
 ParamVariation36=ParameterName=Simulation|VariantValue= 
-ParamDesignator36=U701
-Variation42=Designator=U702|UniqueId=\WGFFHSNI\SPTDQVIX|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator36=U1101
+Variation42=Designator=U1102|UniqueId=\WGFFHSNI\SPTDQVIX|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation37=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator37=U702
+ParamDesignator37=U1102
 ParamVariation38=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator38=U702
+ParamDesignator38=U1102
 ParamVariation39=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator39=U702
+ParamDesignator39=U1102
 ParamVariation40=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator40=U702
+ParamDesignator40=U1102
 ParamVariation41=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator41=U702
+ParamDesignator41=U1102
 ParamVariation42=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator42=U702
+ParamDesignator42=U1102
 ParamVariation43=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator43=U702
+ParamDesignator43=U1102
 ParamVariation44=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator44=U702
+ParamDesignator44=U1102
 ParamVariation45=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator45=U702
+ParamDesignator45=U1102
 ParamVariation46=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator46=U702
+ParamDesignator46=U1102
 ParamVariation47=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator47=U702
+ParamDesignator47=U1102
 ParamVariation48=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator48=U702
+ParamDesignator48=U1102
 ParamVariation49=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator49=U702
+ParamDesignator49=U1102
 ParamVariation50=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator50=U702
+ParamDesignator50=U1102
 ParamVariation51=ParameterName=PCB3D|VariantValue= 
-ParamDesignator51=U702
+ParamDesignator51=U1102
 ParamVariation52=ParameterName=Pin Info|VariantValue= 
-ParamDesignator52=U702
+ParamDesignator52=U1102
 ParamVariation53=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator53=U702
+ParamDesignator53=U1102
 ParamVariation54=ParameterName=Simulation|VariantValue= 
-ParamDesignator54=U702
-Variation43=Designator=U703|UniqueId=\WGFFHSNI\FIPNYWAS|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator54=U1102
+Variation43=Designator=U1103|UniqueId=\WGFFHSNI\FIPNYWAS|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation55=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator55=U703
+ParamDesignator55=U1103
 ParamVariation56=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator56=U703
+ParamDesignator56=U1103
 ParamVariation57=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator57=U703
+ParamDesignator57=U1103
 ParamVariation58=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator58=U703
+ParamDesignator58=U1103
 ParamVariation59=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator59=U703
+ParamDesignator59=U1103
 ParamVariation60=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator60=U703
+ParamDesignator60=U1103
 ParamVariation61=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator61=U703
+ParamDesignator61=U1103
 ParamVariation62=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator62=U703
+ParamDesignator62=U1103
 ParamVariation63=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator63=U703
+ParamDesignator63=U1103
 ParamVariation64=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator64=U703
+ParamDesignator64=U1103
 ParamVariation65=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator65=U703
+ParamDesignator65=U1103
 ParamVariation66=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator66=U703
+ParamDesignator66=U1103
 ParamVariation67=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator67=U703
+ParamDesignator67=U1103
 ParamVariation68=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator68=U703
+ParamDesignator68=U1103
 ParamVariation69=ParameterName=PCB3D|VariantValue= 
-ParamDesignator69=U703
+ParamDesignator69=U1103
 ParamVariation70=ParameterName=Pin Info|VariantValue= 
-ParamDesignator70=U703
+ParamDesignator70=U1103
 ParamVariation71=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator71=U703
+ParamDesignator71=U1103
 ParamVariation72=ParameterName=Simulation|VariantValue= 
-ParamDesignator72=U703
-Variation44=Designator=U704|UniqueId=\WGFFHSNI\QMTJHXFU|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator72=U1103
+Variation44=Designator=U1104|UniqueId=\WGFFHSNI\QMTJHXFU|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation73=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator73=U704
+ParamDesignator73=U1104
 ParamVariation74=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator74=U704
+ParamDesignator74=U1104
 ParamVariation75=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator75=U704
+ParamDesignator75=U1104
 ParamVariation76=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator76=U704
+ParamDesignator76=U1104
 ParamVariation77=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator77=U704
+ParamDesignator77=U1104
 ParamVariation78=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator78=U704
+ParamDesignator78=U1104
 ParamVariation79=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator79=U704
+ParamDesignator79=U1104
 ParamVariation80=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator80=U704
+ParamDesignator80=U1104
 ParamVariation81=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator81=U704
+ParamDesignator81=U1104
 ParamVariation82=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator82=U704
+ParamDesignator82=U1104
 ParamVariation83=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator83=U704
+ParamDesignator83=U1104
 ParamVariation84=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator84=U704
+ParamDesignator84=U1104
 ParamVariation85=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator85=U704
+ParamDesignator85=U1104
 ParamVariation86=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator86=U704
+ParamDesignator86=U1104
 ParamVariation87=ParameterName=PCB3D|VariantValue= 
-ParamDesignator87=U704
+ParamDesignator87=U1104
 ParamVariation88=ParameterName=Pin Info|VariantValue= 
-ParamDesignator88=U704
+ParamDesignator88=U1104
 ParamVariation89=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator89=U704
+ParamDesignator89=U1104
 ParamVariation90=ParameterName=Simulation|VariantValue= 
-ParamDesignator90=U704
-Variation45=Designator=U705|UniqueId=\WGFFHSNI\MPBHWDMA|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator90=U1104
+Variation45=Designator=U1105|UniqueId=\WGFFHSNI\MPBHWDMA|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation91=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator91=U705
+ParamDesignator91=U1105
 ParamVariation92=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator92=U705
+ParamDesignator92=U1105
 ParamVariation93=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator93=U705
+ParamDesignator93=U1105
 ParamVariation94=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator94=U705
+ParamDesignator94=U1105
 ParamVariation95=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator95=U705
+ParamDesignator95=U1105
 ParamVariation96=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator96=U705
+ParamDesignator96=U1105
 ParamVariation97=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator97=U705
+ParamDesignator97=U1105
 ParamVariation98=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator98=U705
+ParamDesignator98=U1105
 ParamVariation99=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator99=U705
+ParamDesignator99=U1105
 ParamVariation100=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator100=U705
+ParamDesignator100=U1105
 ParamVariation101=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator101=U705
+ParamDesignator101=U1105
 ParamVariation102=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator102=U705
+ParamDesignator102=U1105
 ParamVariation103=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator103=U705
+ParamDesignator103=U1105
 ParamVariation104=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator104=U705
+ParamDesignator104=U1105
 ParamVariation105=ParameterName=PCB3D|VariantValue= 
-ParamDesignator105=U705
+ParamDesignator105=U1105
 ParamVariation106=ParameterName=Pin Info|VariantValue= 
-ParamDesignator106=U705
+ParamDesignator106=U1105
 ParamVariation107=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator107=U705
+ParamDesignator107=U1105
 ParamVariation108=ParameterName=Simulation|VariantValue= 
-ParamDesignator108=U705
-Variation46=Designator=U706|UniqueId=\WGFFHSNI\QVBAWONM|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator108=U1105
+Variation46=Designator=U1106|UniqueId=\WGFFHSNI\QVBAWONM|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation109=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator109=U706
+ParamDesignator109=U1106
 ParamVariation110=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator110=U706
+ParamDesignator110=U1106
 ParamVariation111=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator111=U706
+ParamDesignator111=U1106
 ParamVariation112=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator112=U706
+ParamDesignator112=U1106
 ParamVariation113=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator113=U706
+ParamDesignator113=U1106
 ParamVariation114=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator114=U706
+ParamDesignator114=U1106
 ParamVariation115=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator115=U706
+ParamDesignator115=U1106
 ParamVariation116=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator116=U706
+ParamDesignator116=U1106
 ParamVariation117=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator117=U706
+ParamDesignator117=U1106
 ParamVariation118=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator118=U706
+ParamDesignator118=U1106
 ParamVariation119=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator119=U706
+ParamDesignator119=U1106
 ParamVariation120=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator120=U706
+ParamDesignator120=U1106
 ParamVariation121=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator121=U706
+ParamDesignator121=U1106
 ParamVariation122=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator122=U706
+ParamDesignator122=U1106
 ParamVariation123=ParameterName=PCB3D|VariantValue= 
-ParamDesignator123=U706
+ParamDesignator123=U1106
 ParamVariation124=ParameterName=Pin Info|VariantValue= 
-ParamDesignator124=U706
+ParamDesignator124=U1106
 ParamVariation125=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator125=U706
+ParamDesignator125=U1106
 ParamVariation126=ParameterName=Simulation|VariantValue= 
-ParamDesignator126=U706
-Variation47=Designator=U707|UniqueId=\WGFFHSNI\NDVJIFNH|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator126=U1106
+Variation47=Designator=U1107|UniqueId=\WGFFHSNI\NDVJIFNH|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation127=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator127=U707
+ParamDesignator127=U1107
 ParamVariation128=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator128=U707
+ParamDesignator128=U1107
 ParamVariation129=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator129=U707
+ParamDesignator129=U1107
 ParamVariation130=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator130=U707
+ParamDesignator130=U1107
 ParamVariation131=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator131=U707
+ParamDesignator131=U1107
 ParamVariation132=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator132=U707
+ParamDesignator132=U1107
 ParamVariation133=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator133=U707
+ParamDesignator133=U1107
 ParamVariation134=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator134=U707
+ParamDesignator134=U1107
 ParamVariation135=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator135=U707
+ParamDesignator135=U1107
 ParamVariation136=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator136=U707
+ParamDesignator136=U1107
 ParamVariation137=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator137=U707
+ParamDesignator137=U1107
 ParamVariation138=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator138=U707
+ParamDesignator138=U1107
 ParamVariation139=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator139=U707
+ParamDesignator139=U1107
 ParamVariation140=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator140=U707
+ParamDesignator140=U1107
 ParamVariation141=ParameterName=PCB3D|VariantValue= 
-ParamDesignator141=U707
+ParamDesignator141=U1107
 ParamVariation142=ParameterName=Pin Info|VariantValue= 
-ParamDesignator142=U707
+ParamDesignator142=U1107
 ParamVariation143=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator143=U707
+ParamDesignator143=U1107
 ParamVariation144=ParameterName=Simulation|VariantValue= 
-ParamDesignator144=U707
-Variation48=Designator=U708|UniqueId=\WGFFHSNI\MWWAPHUM|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator144=U1107
+Variation48=Designator=U1108|UniqueId=\WGFFHSNI\MWWAPHUM|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation145=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator145=U708
+ParamDesignator145=U1108
 ParamVariation146=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator146=U708
+ParamDesignator146=U1108
 ParamVariation147=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator147=U708
+ParamDesignator147=U1108
 ParamVariation148=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator148=U708
+ParamDesignator148=U1108
 ParamVariation149=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator149=U708
+ParamDesignator149=U1108
 ParamVariation150=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator150=U708
+ParamDesignator150=U1108
 ParamVariation151=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator151=U708
+ParamDesignator151=U1108
 ParamVariation152=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator152=U708
+ParamDesignator152=U1108
 ParamVariation153=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator153=U708
+ParamDesignator153=U1108
 ParamVariation154=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator154=U708
+ParamDesignator154=U1108
 ParamVariation155=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator155=U708
+ParamDesignator155=U1108
 ParamVariation156=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator156=U708
+ParamDesignator156=U1108
 ParamVariation157=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator157=U708
+ParamDesignator157=U1108
 ParamVariation158=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator158=U708
+ParamDesignator158=U1108
 ParamVariation159=ParameterName=PCB3D|VariantValue= 
-ParamDesignator159=U708
+ParamDesignator159=U1108
 ParamVariation160=ParameterName=Pin Info|VariantValue= 
-ParamDesignator160=U708
+ParamDesignator160=U1108
 ParamVariation161=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator161=U708
+ParamDesignator161=U1108
 ParamVariation162=ParameterName=Simulation|VariantValue= 
-ParamDesignator162=U708
-Variation49=Designator=U709|UniqueId=\WGFFHSNI\KCHYGKHD|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator162=U1108
+Variation49=Designator=U1109|UniqueId=\WGFFHSNI\KCHYGKHD|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation163=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator163=U709
+ParamDesignator163=U1109
 ParamVariation164=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator164=U709
+ParamDesignator164=U1109
 ParamVariation165=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator165=U709
+ParamDesignator165=U1109
 ParamVariation166=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator166=U709
+ParamDesignator166=U1109
 ParamVariation167=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator167=U709
+ParamDesignator167=U1109
 ParamVariation168=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator168=U709
+ParamDesignator168=U1109
 ParamVariation169=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator169=U709
+ParamDesignator169=U1109
 ParamVariation170=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator170=U709
+ParamDesignator170=U1109
 ParamVariation171=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator171=U709
+ParamDesignator171=U1109
 ParamVariation172=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator172=U709
+ParamDesignator172=U1109
 ParamVariation173=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator173=U709
+ParamDesignator173=U1109
 ParamVariation174=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator174=U709
+ParamDesignator174=U1109
 ParamVariation175=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator175=U709
+ParamDesignator175=U1109
 ParamVariation176=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator176=U709
+ParamDesignator176=U1109
 ParamVariation177=ParameterName=PCB3D|VariantValue= 
-ParamDesignator177=U709
+ParamDesignator177=U1109
 ParamVariation178=ParameterName=Pin Info|VariantValue= 
-ParamDesignator178=U709
+ParamDesignator178=U1109
 ParamVariation179=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator179=U709
+ParamDesignator179=U1109
 ParamVariation180=ParameterName=Simulation|VariantValue= 
-ParamDesignator180=U709
-Variation50=Designator=U710|UniqueId=\WGFFHSNI\SCOYFUFD|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator180=U1109
+Variation50=Designator=U1110|UniqueId=\WGFFHSNI\SCOYFUFD|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation181=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator181=U710
+ParamDesignator181=U1110
 ParamVariation182=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator182=U710
+ParamDesignator182=U1110
 ParamVariation183=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator183=U710
+ParamDesignator183=U1110
 ParamVariation184=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator184=U710
+ParamDesignator184=U1110
 ParamVariation185=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator185=U710
+ParamDesignator185=U1110
 ParamVariation186=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator186=U710
+ParamDesignator186=U1110
 ParamVariation187=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator187=U710
+ParamDesignator187=U1110
 ParamVariation188=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator188=U710
+ParamDesignator188=U1110
 ParamVariation189=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator189=U710
+ParamDesignator189=U1110
 ParamVariation190=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator190=U710
+ParamDesignator190=U1110
 ParamVariation191=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator191=U710
+ParamDesignator191=U1110
 ParamVariation192=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator192=U710
+ParamDesignator192=U1110
 ParamVariation193=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator193=U710
+ParamDesignator193=U1110
 ParamVariation194=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator194=U710
+ParamDesignator194=U1110
 ParamVariation195=ParameterName=PCB3D|VariantValue= 
-ParamDesignator195=U710
+ParamDesignator195=U1110
 ParamVariation196=ParameterName=Pin Info|VariantValue= 
-ParamDesignator196=U710
+ParamDesignator196=U1110
 ParamVariation197=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator197=U710
+ParamDesignator197=U1110
 ParamVariation198=ParameterName=Simulation|VariantValue= 
-ParamDesignator198=U710
-Variation51=Designator=U711|UniqueId=\WGFFHSNI\TBFRBMNI|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
+ParamDesignator198=U1110
+Variation51=Designator=U1111|UniqueId=\WGFFHSNI\TBFRBMNI|Kind=2|AlternatePart=TLX9291A|AltLibLink_LibIdentifierKind=Library Name And Type|AltLibLink_LibraryIdentifier=OE750.DbLib/IC|AltLibLink_SymbolReference=ACPL-217|AltLibLink_DesignItemID=TLX9291A|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=OE750.DbLib|AltLibLink_UseDBTableName=True|AltLibLink_DatabaseTableName=IC|AltLibLink_VaultGUID= |AltLibLink_ItemGUID= |AltLibLink_RevisionGUID= |AltLibLink_Footprint=SOIC127P700X220-4N|AltLibLink_IsSameFootprint=True
 ParamVariation199=ParameterName=Comment|VariantValue=TLX9291A
-ParamDesignator199=U711
+ParamDesignator199=U1111
 ParamVariation200=ParameterName=Automotive Qualified|VariantValue=True
-ParamDesignator200=U711
+ParamDesignator200=U1111
 ParamVariation201=ParameterName=Component Kind|VariantValue=Standard
-ParamDesignator201=U711
+ParamDesignator201=U1111
 ParamVariation202=ParameterName=ComponentLink1Description|VariantValue=Datasheet
-ParamDesignator202=U711
+ParamDesignator202=U1111
 ParamVariation203=ParameterName=ComponentLink1URL|VariantValue=https://toshiba.semicon-storage.com/info/docget.jsp?did=53137&prodName=TLX9291A
-ParamDesignator203=U711
+ParamDesignator203=U1111
 ParamVariation204=ParameterName=Database Table Name|VariantValue=IC
-ParamDesignator204=U711
+ParamDesignator204=U1111
 ParamVariation205=ParameterName=Description|VariantValue=Optocoupler, Transistor Output, 1 Channel
-ParamDesignator205=U711
+ParamDesignator205=U1111
 ParamVariation206=ParameterName=Footprint|VariantValue=SOIC127P700X220-4N
-ParamDesignator206=U711
+ParamDesignator206=U1111
 ParamVariation207=ParameterName=Ibis Model|VariantValue= 
-ParamDesignator207=U711
+ParamDesignator207=U1111
 ParamVariation208=ParameterName=Library Reference|VariantValue=TLX9291A
-ParamDesignator208=U711
+ParamDesignator208=U1111
 ParamVariation209=ParameterName=Manufacturer|VariantValue=Toshiba
-ParamDesignator209=U711
+ParamDesignator209=U1111
 ParamVariation210=ParameterName=Operating Temperature|VariantValue=-40°C - +125°C
-ParamDesignator210=U711
+ParamDesignator210=U1111
 ParamVariation211=ParameterName=Part Name|VariantValue=TLX9291A
-ParamDesignator211=U711
+ParamDesignator211=U1111
 ParamVariation212=ParameterName=Part Number|VariantValue=TLX9291A
-ParamDesignator212=U711
+ParamDesignator212=U1111
 ParamVariation213=ParameterName=PCB3D|VariantValue= 
-ParamDesignator213=U711
+ParamDesignator213=U1111
 ParamVariation214=ParameterName=Pin Info|VariantValue= 
-ParamDesignator214=U711
+ParamDesignator214=U1111
 ParamVariation215=ParameterName=Signal Integrity|VariantValue= 
-ParamDesignator215=U711
+ParamDesignator215=U1111
 ParamVariation216=ParameterName=Simulation|VariantValue= 
-ParamDesignator216=U711
-Variation52=Designator=R609|UniqueId=\CWKIAOOX\XWYFOMYY|Kind=1|AlternatePart= 
-Variation53=Designator=R1310|UniqueId=\MHSJRSJE\RBJFNIBX|Kind=1|AlternatePart= 
-Variation54=Designator=R1311|UniqueId=\MHSJRSJE\MYVHRXMY|Kind=1|AlternatePart= 
-Variation55=Designator=R1510|UniqueId=\LPOKVVAQ\GPKXKIVE|Kind=1|AlternatePart= 
-Variation56=Designator=R1100|UniqueId=\JOMUKMUD\AHHQJROK|Kind=1|AlternatePart= 
-Variation57=Designator=R1600|UniqueId=\QVVRSYKH\BGNPHYHL|Kind=1|AlternatePart= 
-Variation58=Designator=R1817|UniqueId=\JWUHGFBQ\JOFBBPDF|Kind=1|AlternatePart= 
-Variation59=Designator=R1819|UniqueId=\JWUHGFBQ\MHLIKYVB|Kind=1|AlternatePart= 
-Variation60=Designator=X500|UniqueId=\KDJPDGIV\MYBDRUIL|Kind=1|AlternatePart= 
+ParamDesignator216=U1111
+Variation52=Designator=R601-1|UniqueId=\CWKIAOOX\XWYFOMYY|Kind=1|AlternatePart= 
+Variation53=Designator=R117-1|UniqueId=\MHSJRSJE\RBJFNIBX|Kind=1|AlternatePart= 
+Variation54=Designator=R119-1|UniqueId=\MHSJRSJE\MYVHRXMY|Kind=1|AlternatePart= 
+Variation55=Designator=R601-2|UniqueId=\LPOKVVAQ\GPKXKIVE|Kind=1|AlternatePart= 
+Variation56=Designator=R800-1|UniqueId=\JOMUKMUD\AHHQJROK|Kind=1|AlternatePart= 
+Variation57=Designator=R800-2|UniqueId=\QVVRSYKH\BGNPHYHL|Kind=1|AlternatePart= 
+Variation58=Designator=R117-2|UniqueId=\JWUHGFBQ\JOFBBPDF|Kind=1|AlternatePart= 
+Variation59=Designator=R119-2|UniqueId=\JWUHGFBQ\MHLIKYVB|Kind=1|AlternatePart= 
+Variation60=Designator=X900|UniqueId=\KDJPDGIV\MYBDRUIL|Kind=1|AlternatePart= 
 ParamVariationCount=216
+
+[ProjectVariant3]
+UniqueID=E8C53FC6-A6E9-41A1-88A3-0A2D2CE36A95
+Description=ReducedHVFixed
+AllowFabrication=0
+ParameterCount=0
+VariationCount=60
+Variation1=Designator=IC102-2|UniqueId=\JWUHGFBQ\LAXICVYN|Kind=1|AlternatePart= 
+Variation2=Designator=IC101-2|UniqueId=\JWUHGFBQ\JQNEUQRF|Kind=1|AlternatePart= 
+Variation3=Designator=C113-2|UniqueId=\JWUHGFBQ\LHJJYROM|Kind=1|AlternatePart= 
+Variation4=Designator=C114-2|UniqueId=\JWUHGFBQ\ONGUCBVH|Kind=1|AlternatePart= 
+Variation5=Designator=U100-2|UniqueId=\JWUHGFBQ\OVHDNHXS|Kind=1|AlternatePart= 
+Variation6=Designator=C110-2|UniqueId=\JWUHGFBQ\MYVXGRCQ|Kind=1|AlternatePart= 
+Variation7=Designator=U101-2|UniqueId=\JWUHGFBQ\TKLTMBSD|Kind=1|AlternatePart= 
+Variation8=Designator=C112-2|UniqueId=\JWUHGFBQ\LBVRLKVN|Kind=1|AlternatePart= 
+Variation9=Designator=R119-2|UniqueId=\JWUHGFBQ\MHLIKYVB|Kind=1|AlternatePart= 
+Variation10=Designator=R118-2|UniqueId=\JWUHGFBQ\DIAFTEUA|Kind=1|AlternatePart= 
+Variation11=Designator=C115-2|UniqueId=\JWUHGFBQ\UOVEUPYQ|Kind=1|AlternatePart= 
+Variation12=Designator=IC101-1|UniqueId=\MHSJRSJE\AXVEDERK|Kind=1|AlternatePart= 
+Variation13=Designator=IC102-1|UniqueId=\MHSJRSJE\HLIUQWIH|Kind=1|AlternatePart= 
+Variation14=Designator=U101-1|UniqueId=\MHSJRSJE\CPHRLWHF|Kind=1|AlternatePart= 
+Variation15=Designator=U100-1|UniqueId=\MHSJRSJE\JORBCTSO|Kind=1|AlternatePart= 
+Variation16=Designator=R119-1|UniqueId=\MHSJRSJE\MYVHRXMY|Kind=1|AlternatePart= 
+Variation17=Designator=C112-1|UniqueId=\MHSJRSJE\KTRCBYCC|Kind=1|AlternatePart= 
+Variation18=Designator=X1002|UniqueId=\AHAKFVWA\XLJDPFCH|Kind=1|AlternatePart= 
+Variation19=Designator=X1001|UniqueId=\AHAKFVWA\NFWYNYUX|Kind=1|AlternatePart= 
+Variation20=Designator=X1000|UniqueId=\AHAKFVWA\OTUQNSLA|Kind=1|AlternatePart= 
+Variation21=Designator=IC900|UniqueId=\KDJPDGIV\SEWYLDOE|Kind=1|AlternatePart= 
+Variation22=Designator=R905|UniqueId=\KDJPDGIV\TNRIRPXE|Kind=1|AlternatePart= 
+Variation23=Designator=C906|UniqueId=\KDJPDGIV\RGFUIBUY|Kind=1|AlternatePart= 
+Variation24=Designator=R901|UniqueId=\KDJPDGIV\QQCTCTOJ|Kind=1|AlternatePart= 
+Variation25=Designator=C905|UniqueId=\KDJPDGIV\VDQRJNSO|Kind=1|AlternatePart= 
+Variation26=Designator=C904|UniqueId=\KDJPDGIV\RRJIYCGU|Kind=1|AlternatePart= 
+Variation27=Designator=L900|UniqueId=\KDJPDGIV\KRUELIBQ|Kind=1|AlternatePart= 
+Variation28=Designator=D901|UniqueId=\KDJPDGIV\RSOJREYJ|Kind=1|AlternatePart= 
+Variation29=Designator=F900|UniqueId=\KDJPDGIV\YLLLSOOM|Kind=1|AlternatePart= 
+Variation30=Designator=TR900|UniqueId=\KDJPDGIV\KAJPEMHF|Kind=1|AlternatePart= 
+Variation31=Designator=D900|UniqueId=\KDJPDGIV\YDRBBICA|Kind=1|AlternatePart= 
+Variation32=Designator=X900|UniqueId=\KDJPDGIV\MYBDRUIL|Kind=1|AlternatePart= 
+Variation33=Designator=C901|UniqueId=\KDJPDGIV\LSTTOJIG|Kind=1|AlternatePart= 
+Variation34=Designator=C900|UniqueId=\KDJPDGIV\AUVFKWPY|Kind=1|AlternatePart= 
+Variation35=Designator=C902|UniqueId=\KDJPDGIV\RYLQOJFM|Kind=1|AlternatePart= 
+Variation36=Designator=R900|UniqueId=\KDJPDGIV\VQUIEYBW|Kind=1|AlternatePart= 
+Variation37=Designator=R903|UniqueId=\KDJPDGIV\XSCSGRHU|Kind=1|AlternatePart= 
+Variation38=Designator=R902|UniqueId=\KDJPDGIV\VJSKHQLV|Kind=1|AlternatePart= 
+Variation39=Designator=C903|UniqueId=\KDJPDGIV\YOEYSLAF|Kind=1|AlternatePart= 
+Variation40=Designator=R904|UniqueId=\KDJPDGIV\LVGCWLXK|Kind=1|AlternatePart= 
+Variation41=Designator=C907|UniqueId=\KDJPDGIV\TEETGGJR|Kind=1|AlternatePart= 
+Variation42=Designator=X403|UniqueId=\KJBNEGIR\GXJYMTVF|Kind=1|AlternatePart= 
+Variation43=Designator=X400|UniqueId=\KJBNEGIR\TEFDYVAJ|Kind=1|AlternatePart= 
+Variation44=Designator=X401|UniqueId=\KJBNEGIR\GXQEVWCM|Kind=1|AlternatePart= 
+Variation45=Designator=X404|UniqueId=\KJBNEGIR\HGGXARXU|Kind=1|AlternatePart= 
+Variation46=Designator=C405|UniqueId=\KJBNEGIR\RFPBNVYW|Kind=1|AlternatePart= 
+Variation47=Designator=C407|UniqueId=\KJBNEGIR\MAMGAIMU|Kind=1|AlternatePart= 
+Variation48=Designator=C406|UniqueId=\KJBNEGIR\UJYAPQNS|Kind=1|AlternatePart= 
+Variation49=Designator=C404|UniqueId=\KJBNEGIR\BLYDXGCH|Kind=1|AlternatePart= 
+Variation50=Designator=C400|UniqueId=\KJBNEGIR\XCAVUUXY|Kind=1|AlternatePart= 
+Variation51=Designator=C401|UniqueId=\KJBNEGIR\EKIBCMAF|Kind=1|AlternatePart= 
+Variation52=Designator=C402|UniqueId=\KJBNEGIR\RQRJHQMS|Kind=1|AlternatePart= 
+Variation53=Designator=C403|UniqueId=\KJBNEGIR\DGJDEROT|Kind=1|AlternatePart= 
+Variation54=Designator=X402|UniqueId=\KJBNEGIR\IXBGHEOT|Kind=1|AlternatePart= 
+Variation55=Designator=C1302-1|UniqueId=\IPPXJKGT\XWMPRYWB|Kind=0|AlternatePart= 
+Variation56=Designator=C1306-1|UniqueId=\IPPXJKGT\GULFVLVU|Kind=0|AlternatePart= 
+Variation57=Designator=C1310-1|UniqueId=\IPPXJKGT\GAOEJXLG|Kind=0|AlternatePart= 
+Variation58=Designator=C1314-1|UniqueId=\IPPXJKGT\PLJBDXHN|Kind=0|AlternatePart= 
+Variation59=Designator=C1318-1|UniqueId=\IPPXJKGT\SPLDTYOF|Kind=0|AlternatePart= 
+Variation60=Designator=C1322-1|UniqueId=\IPPXJKGT\BCBOQQWT|Kind=0|AlternatePart= 
+ParamVariationCount=0
+
+[GeneratedDocument1]
+DocumentPath=..\Assembly default\BOM\bom-slave-12-ltc6811-1(automotive).xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument2]
+DocumentPath=..\Assembly default\Pick Place\Pick Place for slave(automotive).txt
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=..\Assembly default\ExportSTEP\slave(automotive).step
+DItemRevisionGUID=
 
 [Parameter1]
 Name=GlobalDate
@@ -1311,7 +1442,7 @@ OutputDefault20=0
 [OutputGroup2]
 Name=Simulator Outputs
 Description=
-TargetPrinter=OneNote
+TargetPrinter=HP Color LaserJet M254dw (C74D7F)
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 
 [OutputGroup3]

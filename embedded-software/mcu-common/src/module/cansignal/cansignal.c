@@ -81,6 +81,7 @@ static void CANS_ParseMessage(CAN_NodeTypeDef_e canNode, CANS_messagesRx_e msgId
 static uint8_t CANS_CheckCanTiming(void);
 static void CANS_SetCurrentSensorPresent(uint8_t command);
 static void CANS_SetCurrentSensorCCPresent(uint8_t command);
+static void CANS_SetIsolationMonitorPresent(uint8_t command);
 /*================== Function Implementations =============================*/
 
 /*================== Public functions =====================================*/
@@ -188,23 +189,42 @@ static STD_RETURN_TYPE_e CANS_PeriodicTransmit(void) {
  * handles the processing of received CAN messages.
  *
  * This function gets the messages in the receive buffer
- * of the CAN module. If a message ID is
- * matching one of the IDs in the configuration of
+ * of the CAN module. If a message ID and/or message ID AND mux ID
+ * matches one of the IDs/ID+MUX in the configuration of
  * CANS module, the signal processing is executed
  * by call to CANS_ParseMessage.
+ *
+ * Message ID may not be unique and the first data byte is used
+ * in many cases as an op-code / data identifier to distinguish
+ * different message types.
  *
  * @return E_OK, if a message has been received and parsed, E_NOT_OK otherwise
  */
 static STD_RETURN_TYPE_e CANS_PeriodicReceive(void) {
     Can_PduType msg = {};
+    CAN_MSG_RX_TYPE_s * pCanMsg = NULL;
     STD_RETURN_TYPE_e result_node0 = E_NOT_OK, result_node1 = E_NOT_OK;
     uint32_t i = 0;
 
 #if CAN_USE_CAN_NODE0 == TRUE
+    pCanMsg = &can0_RxMsgs[0];
     while (CAN_ReceiveBuffer(CAN_NODE0, &msg)  ==  E_OK) {
-        for (i = 0; i < can_CAN0_rx_length; i++) {
-            if (msg.id  ==  can0_RxMsgs[i].ID) {
-                CANS_ParseMessage(CAN_NODE0, (CANS_messagesRx_e)i, msg.sdu);
+        for (i = 0; i < can_CAN0_rx_length; i++, pCanMsg++) {
+            if (msg.id == pCanMsg->ID
+            && (pCanMsg->muxID == 0
+			|| ( msg.dlc > 0 && pCanMsg->muxID == msg.sdu[0] ) ) ) {
+            	/*
+            	 * Check if we have a shared CAN ID message number, this allows a common
+            	 * message to be defined which may or may not have an actual single message
+            	 * return, but my be at the beginning of all transmissions, such as HW status
+            	 */
+            	if (pCanMsg->sharedMsgId != 0 && pCanMsg->sharedMsgId <= CAN0_MSG_LAST_INDEX) {
+            		CANS_ParseMessage(CAN_NODE0, (CANS_messagesRx_e)pCanMsg->sharedMsgId, msg.sdu);
+            	}
+            	/*
+            	 * CAN message identified and main message block now parsed
+            	 */
+                CANS_ParseMessage(CAN_NODE0, (CANS_messagesRx_e)pCanMsg->MSG, msg.sdu);
                 result_node0 = E_OK;
             }
         }
@@ -214,10 +234,16 @@ static STD_RETURN_TYPE_e CANS_PeriodicReceive(void) {
 #endif
 
 #if CAN_USE_CAN_NODE1 == TRUE
+    pCanMsg = &can1_RxMsgs[0];
     while (CAN_ReceiveBuffer(CAN_NODE1, &msg) == E_OK) {
-        for (i = 0; i < can_CAN1_rx_length; i++) {
-            if (msg.id == can1_RxMsgs[i].ID) {
-                CANS_ParseMessage(CAN_NODE1, (CANS_messagesRx_e)i + can_CAN0_rx_length - CAN0_BUFFER_BYPASS_NUMBER_OF_IDs, msg.sdu);
+        for (i = 0; i < can_CAN1_rx_length; i++, pCanMsg++) {
+        	if (msg.id == pCanMsg->ID
+			&& (pCanMsg->muxID == 0
+			|| ( msg.dlc > 0 && pCanMsg->muxID == msg.sdu[0] ) ) ) {
+        		if (pCanMsg->sharedMsgId != 0 && pCanMsg->sharedMsgId <= CAN1_MSG_LAST_INDEX) {
+					CANS_ParseMessage(CAN_NODE1, (CANS_messagesRx_e)pCanMsg->sharedMsgId, msg.sdu);
+				}
+                CANS_ParseMessage(CAN_NODE1, (CANS_messagesRx_e)pCanMsg->MSG, msg.sdu);
                 result_node1 = E_OK;
             }
         }
@@ -475,9 +501,44 @@ static void CANS_SetCurrentSensorCCPresent(uint8_t command) {
 }
 
 
+/**
+ * @brief   set flag for presence of isolation monitor sensor.
+ *
+ * @return  none
+ *
+ */
+static void CANS_SetIsolationMonitorPresent(uint8_t command) {
+    if (command == TRUE) {
+        taskENTER_CRITICAL();
+        cans_state.isolation_monitor_present = TRUE;
+        taskEXIT_CRITICAL();
+    } else {
+        taskENTER_CRITICAL();
+        cans_state.isolation_monitor_present = FALSE;
+        taskEXIT_CRITICAL();
+    }
+}
+
+
 
 /**
- * @brief   set flag for presence of current sensor.
+ * @brief   check flag for presence of isolation monitor sensor.
+ *
+ * @return  retval  TRUE if a isolation monitor sensor is present, FALSE otherwise
+ *
+ */
+extern uint8_t CANS_IsIsolationMonitorPresent(void) {
+    uint8_t retval = FALSE;
+
+    retval    = cans_state.isolation_monitor_present;
+
+    return (retval);
+}
+
+
+
+/**
+ * @brief   check flag for presence of current sensor.
  *
  * @return  retval  TRUE if a current sensor is present, FALSE otherwise
  *
@@ -493,7 +554,7 @@ extern uint8_t CANS_IsCurrentSensorPresent(void) {
 
 
 /**
- * @brief   set flag for sending of C-C by current sensor.
+ * @brief   check flag for sending of C-C by current sensor.
  *
  * @return  retval  TRUE if C-C is being sent, FALSE otherwise
  *

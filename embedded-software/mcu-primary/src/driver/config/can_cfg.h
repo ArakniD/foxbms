@@ -63,9 +63,13 @@
 #include "io.h"
 
 /*================== Macros and Definitions ===============================*/
-
+#ifdef IO_PIN_CAN_0_TRANS_STANDBY_CONTROL
+#define CAN_USE_STANDBY_CONTROL		   1
 #define CAN_0_TRANS_STANDBY_CONTROL    IO_PIN_CAN_0_TRANS_STANDBY_CONTROL
+#ifdef IO_PIN_CAN_1_TRANS_STANDBY_CONTROL
 #define CAN_1_TRANS_STANDBY_CONTROL    IO_PIN_CAN_1_TRANS_STANDBY_CONTROL
+#endif
+#endif
 
 /* **************************************************************************************
  *  CAN BUFFER OPTIONS
@@ -145,7 +149,7 @@
  * \par Default:
  * 1
 */
-#define CAN_USE_STANDBY_CONTROL          (1U)
+#define CAN_USE_STANDBY_CONTROL          (0U)
 
 /* transmit buffer */
 /**
@@ -295,11 +299,14 @@
 #define CAN_SW_RESET_WITH_DEVICE_ID        (0U)
 
 typedef struct CAN_MSG_RX_TYPE {
-    uint32_t ID;    /*!< message ID */
-    uint32_t mask;  /*!< mask or 0x0000 to select list mode */
-    uint8_t DLC;    /*!< data length */
-    uint8_t RTR;    /*!< rtr bit */
-    uint32_t fifo;  /*!< selected CAN hardware (CAN_FILTER_FIFO0 or CAN_FILTER_FIFO1) */
+	uint32_t MSG;			/*!< CAN message enum */
+	uint32_t sharedMsgId; 	/*!< CAN Message shared and parsed with this reception */
+    uint32_t ID;    		/*!< message ID */
+    uint8_t  muxID; 		/*!< message MUX ID; First data byte */
+    uint32_t mask;  		/*!< mask or 0x0000 to select list mode */
+    uint8_t DLC;    		/*!< data length */
+    uint8_t RTR;    		/*!< rtr bit */
+    uint32_t fifo;  		/*!< selected CAN hardware (CAN_FILTER_FIFO0 or CAN_FILTER_FIFO1) */
     STD_RETURN_TYPE_e (*func)(uint32_t ID, uint8_t*, uint8_t, uint8_t);  /*!< callback function */
 } CAN_MSG_RX_TYPE_s;
 
@@ -315,6 +322,7 @@ typedef uint32_t (*can_callback_funcPtr)(uint32_t idx, void * value);
  *  a callback function if transfer of TX message to CAN module is successful
  */
 typedef struct  {
+	uint32_t MSG;					/*!< CAN message enum */
     uint32_t ID;                    /*!< CAN message id */
     uint8_t DLC;                    /*!< CAN message data length code */
     uint32_t repetition_time;       /*!< CAN message cycle time */

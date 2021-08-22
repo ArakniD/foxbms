@@ -200,9 +200,9 @@ uint32_t CAN_Init(void) {
     /* set DBF bit to 0 for CAN activity while in debug mode */
     CLEAR_BIT(hcan0.Instance->MCR, CAN_MCR_DBF);
 
-#if CAN_USE_STANDBY_CONTROL == 1
+#ifdef CAN_0_TRANS_STANDBY_CONTROL
     IO_WritePin(CAN_0_TRANS_STANDBY_CONTROL, IO_PIN_SET);
-#endif /* CAN_USE_STANDBY_CONTROL == 1 */
+#endif /* def(CAN_0_TRANS_STANDBY_CONTROL) */
 
     /* Start CAN */
     HAL_CAN_Start(&hcan0);
@@ -251,9 +251,9 @@ uint32_t CAN_Init(void) {
     /* set DBF bit to 0 for CAN activity while in debug mode */
     CLEAR_BIT(hcan1.Instance->MCR, CAN_MCR_DBF);
 
-#if CAN_USE_STANDBY_CONTROL == 1
+#ifdef CAN_1_TRANS_STANDBY_CONTROL
     IO_WritePin(CAN_1_TRANS_STANDBY_CONTROL, IO_PIN_SET);
-#endif /* CAN_USE_STANDBY_CONTROL == 1 */
+#endif /* def(CAN_1_TRANS_STANDBY_CONTROL) */
 
     /* Start CAN */
     HAL_CAN_Start(&hcan1);

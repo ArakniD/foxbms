@@ -148,6 +148,7 @@ typedef enum {
     CONT_STATEMACH_NORMAL                    = 6,    /*!<    */
     CONT_STATEMACH_CHARGE_PRECHARGE          = 7,    /*!<    */
     CONT_STATEMACH_CHARGE                    = 8,    /*!<    */
+	CONT_STATEMACH_TRIPPED					 = 9,    /*!< External Supply Tripped   */
     CONT_STATEMACH_UNDEFINED                 = 20,   /*!< undefined state                                */
     CONT_STATEMACH_RESERVED1                 = 0x80, /*!< reserved state                                 */
     CONT_STATEMACH_ERROR                     = 0xF0, /*!< Error-State:  */
@@ -168,18 +169,20 @@ typedef enum {
     CONT_PRECHARGE_CHECK_VOLTAGES                 = 8,    /*!< Next step of precharge sequence: check if voltages OK */
     CONT_PRECHARGE_OPEN_PRECHARGE                 = 9,    /*!< Next step of precharge sequence: open precharge */
     CONT_ERROR                                    = 10,   /*!< Error state */
+	CONT_TRIPPED								  = 11,   /*!< Tripped state */
 } CONT_STATEMACH_SUB_e;
 
 /**
  * State requests for the CONT statemachine
  */
 typedef enum {
-    CONT_STATE_INIT_REQUEST                = CONT_STATEMACH_INITIALIZATION,           /*!<    */
-    CONT_STATE_STANDBY_REQUEST             = CONT_STATEMACH_STANDBY,                     /*!<    */
-    CONT_STATE_NORMAL_REQUEST              = CONT_STATEMACH_NORMAL,                /*!<    */
-    CONT_STATE_CHARGE_REQUEST              = CONT_STATEMACH_CHARGE,                /*!<    */
-    CONT_STATE_ERROR_REQUEST               = CONT_STATEMACH_ERROR,   /*!<    */
-    CONT_STATE_NO_REQUEST                  = CONT_STATEMACH_RESERVED1,                /*!<    */
+    CONT_STATE_INIT_REQUEST                = CONT_STATEMACH_INITIALIZATION,   /*!<    */
+    CONT_STATE_STANDBY_REQUEST             = CONT_STATEMACH_STANDBY,          /*!<    */
+    CONT_STATE_NORMAL_REQUEST              = CONT_STATEMACH_NORMAL,           /*!<    */
+    CONT_STATE_CHARGE_REQUEST              = CONT_STATEMACH_CHARGE,           /*!<    */
+    CONT_STATE_ERROR_REQUEST               = CONT_STATEMACH_ERROR,   	      /*!<    */
+	CONT_STATE_TRIPPED_REQUEST             = CONT_STATEMACH_TRIPPED, 	      /*!<    */
+    CONT_STATE_NO_REQUEST                  = CONT_STATEMACH_RESERVED1,        /*!<    */
 } CONT_STATE_REQUEST_e;
 
 /**

@@ -51,7 +51,7 @@ def build(bld):
         os.path.join('config', 'eepr_cfg.c'),
         os.path.join('config', 'isoguard_cfg.c'),
         os.path.join('contactor', 'contactor.c'),
-        os.path.join('isoguard', 'ir155.c'),
+        os.path.join('isoguard', 'sim100.c'),
         os.path.join('isoguard', 'isoguard.c'),
         os.path.join('nvram', 'eepr.c')])
 

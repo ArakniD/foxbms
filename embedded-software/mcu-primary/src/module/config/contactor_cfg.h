@@ -125,6 +125,11 @@
 #define CONT_MAIN_MINUS_CONTROL                 IO_PIN_CONTACTOR_2_CONTROL
 #define CONT_MAIN_MINUS_FEEDBACK                IO_PIN_CONTACTOR_2_FEEDBACK
 
+#if BS_EFUSE_ON_CONTACTORS == 1
+#define CONT_EFUSE_RESET 						IO_PIN_CONTACTOR_SUPPLY_SHUTDOWN
+#define CONT_EFUSE_STATUS						IO_PIN_CONTACTOR_SUPPLY_FAULT
+#endif
+
 #if BS_SEPARATE_POWERLINES == 1
 #define CONT_CHARGE_MAIN_PLUS_CONTROL           IO_PIN_CONTACTOR_3_CONTROL
 #define CONT_CHARGE_MAIN_PLUS_FEEDBACK          IO_PIN_CONTACTOR_3_FEEDBACK
@@ -307,9 +312,10 @@
  * Symbolic names for contactors' possible states
  */
 typedef enum {
-    CONT_SWITCH_OFF     = 0,    /*!< Contactor off         --> Contactor is open           */
-    CONT_SWITCH_ON      = 1,    /*!< Contactor on          --> Contactor is closed         */
-    CONT_SWITCH_UNDEF   = 2,    /*!< Contactor undefined   --> Contactor state not known   */
+    CONT_SWITCH_OFF     = 0,    /*!< Contactor off         --> Contactor is open             */
+    CONT_SWITCH_ON      = 1,    /*!< Contactor on          --> Contactor is closed           */
+	CONT_SWITCH_TRIPPED = 2,    /*!< Contactor tripped     --> Contactor is open and tripped */
+    CONT_SWITCH_UNDEF   = 3,    /*!< Contactor undefined   --> Contactor state not known     */
 } CONT_ELECTRICAL_STATE_TYPE_s;
 
 /**
@@ -347,6 +353,10 @@ typedef struct {
     CONT_FEEDBACK_TYPE_e feedback_pin_type;
 } CONT_CONFIG_s;
 
+typedef struct {
+	IO_PORTS_e reset_pin;
+	IO_PORTS_e status_pin;
+} CONT_EFUSE_s;
 
 typedef enum {
     CONT_POWERLINE_NORMAL   = 0,
@@ -357,6 +367,7 @@ typedef enum {
 
 extern const CONT_CONFIG_s cont_contactors_config[BS_NR_OF_CONTACTORS];
 extern CONT_ELECTRICAL_STATE_s cont_contactor_states[BS_NR_OF_CONTACTORS];
+extern CONT_EFUSE_s cont_contactor_efuse;
 
 /*================== Function Prototypes ==================================*/
 
@@ -377,6 +388,16 @@ extern STD_RETURN_TYPE_e CONT_CheckPrecharge(CONT_WHICH_POWERLINE_e caller);
  *
  */
 extern STD_RETURN_TYPE_e CONT_CheckFuse(CONT_WHICH_POWERLINE_e caller);
+
+/**
+ * Function to check tripped state. Contactor supply can trip on overcurrent
+ * and needs to be checked when requesting contactor closing, or checking if
+ * contactors have not closed due to tripped status
+ *
+ * @return  Returns E_OK if not tripped, E_NOT_OK if tripped
+ *
+ */
+extern STD_RETURN_TYPE_e CONT_CheckContactorEFuse();
 
 /*================== Function Implementations =============================*/
 

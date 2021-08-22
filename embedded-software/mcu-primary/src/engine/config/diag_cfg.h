@@ -92,6 +92,7 @@
 #define DIAG_ERROR_CAN_TIMING_CC_SENSITIVITY    (100)
 #define DIAG_ERROR_CAN_SENSOR_SENSITIVITY       (100)
 
+#define DIAG_ERROR_CONTACTOR_FUSE_SENSITIVITY   (50)
 #define DIAG_ERROR_MAIN_PLUS_SENSITIVITY        (50)
 #define DIAG_ERROR_MAIN_MINUS_SENSITIVITY       (50)
 #define DIAG_ERROR_PRECHARGE_SENSITIVITY        (50)
@@ -325,6 +326,11 @@
  * @brief   DoD was detected
  */
 #define DIAG_CH_DEEP_DISCHARGE_DETECTED                     DIAG_ID_93
+
+/**
+ * @brief   Contactors eFuse
+ */
+#define DIAG_CH_CONTACTOR_EFUSE								DIAG_ID_94
 
 /**
  * enable state of diagnosis entry

@@ -4,9 +4,9 @@ C:\sandbox\github\foxBMS\hardware\hw-master\v1.0.6-2\Sources\..\Assembly default
 ========================================================================================================================
 File Design Information:
 
-Date:       11/01/20
-Time:       09:44
-Revision:   458e69da68d0267e2b119ce4528c29b51609993c
+Date:       12/01/20
+Time:       06:21
+Revision:   a0deebe6023ffc180d78e0868cdc2e5ccba63920
 Variant:    default
 Units used: mil
 

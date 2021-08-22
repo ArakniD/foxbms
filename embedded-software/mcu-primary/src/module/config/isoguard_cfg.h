@@ -71,7 +71,16 @@
 /**
  * Enable/Disable switch for the isoguard module
  */
-#define ISO_ISOGUARD_ENABLE
+//#define ISO_ISOGUARD_ENABLE
+
+/**
+ * Enable/Disable switch for the isoguard module
+ */
+#define ISO_SIM100_ENABLE
+
+#if defined(ISO_SIM100_ENABLE) && defined(ISO_ISOGUARD_ENABLE)
+#error "SIM100 and ISOGUARD enabled, only one can be enabled"
+#endif
 
 /**
  * @ingroup CONFIG_ISOGUARD

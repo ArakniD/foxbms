@@ -216,9 +216,9 @@ typedef enum {
  * or maximum operating limit (MOL) is violated, the respective flag will be
  * set.
  */
-#define BS_CURRENTMAX_CHARGE_PL0_MSL_mA        (180000u)
-#define BS_CURRENTMAX_CHARGE_PL0_RSL_mA        (170000u)
-#define BS_CURRENTMAX_CHARGE_PL0_MOL_mA        (160000u)
+#define BS_CURRENTMAX_CHARGE_PL0_MSL_mA        (75000u)
+#define BS_CURRENTMAX_CHARGE_PL0_RSL_mA        (60000u)
+#define BS_CURRENTMAX_CHARGE_PL0_MOL_mA        (50000u)
 
 /**
  * @brief Maximum operation limit of current on the powerline 0 in
@@ -266,7 +266,7 @@ typedef enum {
  * If set to FALSE, foxBMS checks when balancing must be done and activates it accordingly.
  *
 */
-#define BALANCING_DEFAULT_INACTIVE           TRUE
+#define BALANCING_DEFAULT_INACTIVE           FALSE
 
 /**
  * @ingroup CONFIG_BATTERYSYSTEM
@@ -299,7 +299,7 @@ typedef enum {
  * If set to TRUE: contactors will be opened
  * If set to FALSE: contactors will NOT be opened
  */
-#define BMS_OPEN_CONTACTORS_ON_INSULATION_ERROR     FALSE
+#define BMS_OPEN_CONTACTORS_ON_INSULATION_ERROR     TRUE
 
 /**
  * @ingroup CONFIG_BATTERYSYSTEM
@@ -331,7 +331,7 @@ typedef enum {
  * \par Default:
  * 3
 */
-#define BS_NR_OF_CONTACTORS                        6
+#define BS_NR_OF_CONTACTORS                        3
 
 /**
  * @ingroup CONFIG_BATTERYSYSTEM
@@ -342,7 +342,17 @@ typedef enum {
  * 1
 */
 /* #define BS_SEPARATE_POWERLINES 0 */
-#define BS_SEPARATE_POWERLINES 1
+#define BS_SEPARATE_POWERLINES 0
+
+/**
+ * @ingroup CONFIG_BATTERYSYSTEM
+ * eFuse on contactor supplies
+ * \par Type:
+ * select(2)
+ * \par Default:
+ * 1
+*/
+#define BS_EFUSE_ON_CONTACTORS 1
 
 #if BS_NR_OF_CONTACTORS > 3 && BS_SEPARATE_POWERLINES == 0
 #error "Configuration mismatch: Can't use only one powerline with more than 3 contactors"

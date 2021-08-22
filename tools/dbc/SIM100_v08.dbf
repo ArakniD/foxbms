@@ -1,0 +1,298 @@
+//******************************BUSMASTER Messages and signals Database ******************************//
+
+[DATABASE_VERSION] 1.3
+
+[PROTOCOL] CAN
+
+[BUSMASTER_VERSION] [3.2.2]
+[NUMBER_OF_MESSAGES] 2
+
+[START_MSG] Request_from_Host,168820993,5,4,0,X,Host
+[START_SIGNALS] Restart,32,5,0,U,4294967295,0,0,0,1,,m193,SIM100
+[VALUE_DESCRIPTION] "Signal to restart SIM100",19088743
+[START_SIGNALS] Excitation_pulse_off,32,5,0,U,4294967295,0,0,0,1,,m98,SIM100
+[VALUE_DESCRIPTION] "Turn off excitation pulse",3735928351
+[START_SIGNALS] Max_battery_working_voltage,16,3,0,U,65535,0,0,0,1,V,m240,SIM100
+[START_SIGNALS] Request_mux,8,1,0,U,255,0,0,0,1,,M,SIM100
+[VALUE_DESCRIPTION] "Request 'Vp high resolution'",97
+[VALUE_DESCRIPTION] "Request 'Vn high resolution'",96
+[VALUE_DESCRIPTION] "Request 'Temperature'",128
+[VALUE_DESCRIPTION] "Request 'error flags'",229
+[VALUE_DESCRIPTION] "Request 'battery voltage'",228
+[VALUE_DESCRIPTION] "Request 'voltages Vp and Vn'",227
+[VALUE_DESCRIPTION] "Request 'isolation capacitances'",226
+[VALUE_DESCRIPTION] "Request 'isolation resistances'",225
+[VALUE_DESCRIPTION] "Request 'isolation state'",224
+[VALUE_DESCRIPTION] "Request 'Serial number 3'",11
+[VALUE_DESCRIPTION] "Request 'Serial number 2'",10
+[VALUE_DESCRIPTION] "Request 'Serial number 1'",9
+[VALUE_DESCRIPTION] "Request 'Serial number 0'",8
+[VALUE_DESCRIPTION] "Request 'Version 2'",7
+[VALUE_DESCRIPTION] "Request 'Version 1'",6
+[VALUE_DESCRIPTION] "Request 'Version 0'",5
+[VALUE_DESCRIPTION] "Request 'Part name 3'",4
+[VALUE_DESCRIPTION] "Request 'Part name 2'",3
+[VALUE_DESCRIPTION] "Request 'Part name 1'",2
+[VALUE_DESCRIPTION] "Request 'Part name 0'",1
+[VALUE_DESCRIPTION] "Set max battery design voltage",240
+[VALUE_DESCRIPTION] "Restart SIM100 ",193
+[VALUE_DESCRIPTION] "Turn excitation pulse off",98
+[END_MSG]
+
+[START_MSG] SIM100_Report,168820992,8,48,0,X,SIM100
+[START_SIGNALS] Vp_hi_res,32,5,0,I,2147483647,-2147483648,0,0,1,µV,m97,Host
+[START_SIGNALS] Vn_hi_res,32,5,0,I,2147483647,-2147483648,0,0,1,µV,m96,Host
+[START_SIGNALS] Max_battery_working_voltage,16,3,0,U,65535,0,0,0,1,V,m240,
+[START_SIGNALS] Temperature,32,5,0,I,2147483647,-2147483648,0,0,1,mCelsius,m128,Host
+[START_SIGNALS] Serial_number_3,32,2,0,U,4294967295,0,1,0,1,,m11,
+[START_SIGNALS] Serial_number_2,32,2,0,U,4294967295,0,1,0,1,,m10,
+[START_SIGNALS] Serial_number_1,32,2,0,U,4294967295,0,1,0,1,,m9,
+[START_SIGNALS] Serial_number_0,32,2,0,U,4294967295,0,1,0,1,,m8,
+[START_SIGNALS] Version_2,32,2,0,U,4294967295,0,1,0,1,,m7,
+[START_SIGNALS] Version_1,32,2,0,U,4294967295,0,1,0,1,,m6,
+[START_SIGNALS] Version_0,32,2,0,U,4294967295,0,1,0,1,,m5,
+[START_SIGNALS] Part_name_3,32,2,0,U,4294967295,0,1,0,1,,m4,
+[START_SIGNALS] Part_name_2,32,2,0,U,4294967295,0,1,0,1,,m3,
+[START_SIGNALS] Part_name_1,32,2,0,U,4294967295,0,1,0,1,,m2,
+[START_SIGNALS] Hardware_Error,1,2,7,B,1,0,0,0,1,,m224,
+[START_SIGNALS] Part_name_0,32,2,0,U,4294967295,0,1,0,1,,m1,
+[START_SIGNALS] Err_CH,1,3,5,B,1,0,0,0,1,,m229,
+[START_SIGNALS] No_New_Estimates,1,2,6,B,1,0,0,0,1,,m224,
+[START_SIGNALS] High_Uncertaintly,1,2,5,B,1,0,0,0,1,,m224,
+[START_SIGNALS] High_Battery_Voltage,1,2,3,B,1,0,0,0,1,,m224,
+[START_SIGNALS] Low_Battery_Voltage,1,2,2,B,1,0,0,0,1,,m224,
+[START_SIGNALS] Isolation_status_bits,2,2,0,U,3,0,0,0,1,,m224,
+[START_SIGNALS] Err_Vpwr,1,3,2,B,1,0,0,0,1,,m229,
+[START_SIGNALS] Err_Vexi,1,3,3,B,1,0,0,0,1,,m229,
+[START_SIGNALS] Err_VxR,1,3,4,B,1,0,0,0,1,,m229,
+[START_SIGNALS] Err_Vx1,1,3,6,B,1,0,0,0,1,,m229,
+[START_SIGNALS] Err_Vx2,1,3,7,B,1,0,0,0,1,,m229,
+[START_SIGNALS] Vb_max_uncertainty,8,8,0,U,255,0,0,0,1,%,m228,
+[START_SIGNALS] Vb_max,16,7,0,U,65535,0,0,0,1,V,m228,
+[START_SIGNALS] Vb_uncertainty,8,5,0,U,255,0,0,0,1,%,m228,
+[START_SIGNALS] Vb,16,4,0,U,65535,0,0,0,1,V,m228,Host
+[START_SIGNALS] Vn_uncertainty,8,8,0,I,127,-128,0,0,1,%,m227,Host
+[START_SIGNALS] Vn,16,7,0,I,32767,-32768,0,0,1,V,m227,Host
+[START_SIGNALS] Vp_uncertainty,8,5,0,I,127,-128,0,0,1,%,m227,Host
+[START_SIGNALS] Vp,16,4,0,I,32767,-32768,0,0,1,V,m227,Host
+[START_SIGNALS] Cn_uncertainty,8,8,0,U,255,0,0,0,1,%,m226,Host
+[START_SIGNALS] Cn,16,7,0,U,65535,0,0,0,1,nF,m226,Host
+[START_SIGNALS] Cp_uncertainty,8,5,0,U,255,0,0,0,1,%,m226,Host
+[START_SIGNALS] Cp,16,4,0,U,65535,0,0,0,1,nF,m226,Host
+[START_SIGNALS] Rn_uncertainty,8,8,0,U,255,0,0,0,1,,m225,Host
+[START_SIGNALS] Rn,16,7,0,U,65535,0,0,0,1,kOhm,m225,Host
+[START_SIGNALS] Rp_uncertainty,8,5,0,U,255,0,0,0,1,%,m225,Host
+[START_SIGNALS] Rp,16,4,0,U,65535,0,0,0,1,kOhm,m225,Host
+[START_SIGNALS] Energy_stored_uncertainty,8,8,0,U,255,0,0,0,1,%,m224,Host
+[START_SIGNALS] Energy_stored,16,7,0,U,65535,0,0,0,1,mJ,m224,Host
+[START_SIGNALS] Electrical_isolation_uncertainty,8,5,0,U,255,0,0,0,1,%,m224,Host
+[START_SIGNALS] Electrical_isolation,16,4,0,U,65535,0,0,0,1,Ohm/V,m224,Host
+[START_SIGNALS] OpCode_mux,8,1,0,U,255,0,0,0,1,,M,Host
+[VALUE_DESCRIPTION] "'Vp high resolution'",97
+[VALUE_DESCRIPTION] "'Vn high resolution'",96
+[VALUE_DESCRIPTION] "'Max battery design voltage'",240
+[VALUE_DESCRIPTION] "'Temperature'",128
+[VALUE_DESCRIPTION] "'error flags'",229
+[VALUE_DESCRIPTION] "'battery voltage'",228
+[VALUE_DESCRIPTION] "'voltages Vp and Vn'",227
+[VALUE_DESCRIPTION] "'isolation capacitances'",226
+[VALUE_DESCRIPTION] "'isolation resistances'",225
+[VALUE_DESCRIPTION] "'isolation state'",224
+[VALUE_DESCRIPTION] "'Serial number 3'",11
+[VALUE_DESCRIPTION] "'Serial number 2'",10
+[VALUE_DESCRIPTION] "'Serial number 1'",9
+[VALUE_DESCRIPTION] "'Serial number 0'",8
+[VALUE_DESCRIPTION] "'Version 2'",7
+[VALUE_DESCRIPTION] "'Version 1'",6
+[VALUE_DESCRIPTION] "'Version 0'",5
+[VALUE_DESCRIPTION] " 'Part name 3'",4
+[VALUE_DESCRIPTION] "'Part name 2'",3
+[VALUE_DESCRIPTION] "'Part name 1'",2
+[VALUE_DESCRIPTION] "'Part name 0'",1
+[END_MSG]
+
+[START_VALUE_TABLE]
+[START_TABLE] OpCode_mux
+[VALUE_DESCRIPTION] "'error flags'",229
+[VALUE_DESCRIPTION] "'battery voltage'",228
+[VALUE_DESCRIPTION] "'voltages Vp and Vn'",227
+[VALUE_DESCRIPTION] "'isolation capacitances'",226
+[VALUE_DESCRIPTION] "'isolation resistances'",225
+[VALUE_DESCRIPTION] "'isolation state'",224
+[VALUE_DESCRIPTION] "'Serial number 3'",11
+[VALUE_DESCRIPTION] "'Serial number 2'",10
+[VALUE_DESCRIPTION] "'Serial number 1'",9
+[VALUE_DESCRIPTION] "'Serial number 0'",8
+[VALUE_DESCRIPTION] "'Version 2'",7
+[VALUE_DESCRIPTION] "'Version 1'",6
+[VALUE_DESCRIPTION] "'Version 0'",5
+[VALUE_DESCRIPTION] " 'Part name 3'",4
+[VALUE_DESCRIPTION] "'Part name 2'",3
+[VALUE_DESCRIPTION] "'Part name 1'",2
+[VALUE_DESCRIPTION] "'Part name 0'",1
+[END_TABLE]
+[START_TABLE] SIM100_Request_mux
+[VALUE_DESCRIPTION] "Request 'error flags'",229
+[VALUE_DESCRIPTION] "Request 'battery voltage'",228
+[VALUE_DESCRIPTION] "Request 'voltages Vp and Vn'",227
+[VALUE_DESCRIPTION] "Request 'isolation capacitances'",226
+[VALUE_DESCRIPTION] "Request 'isolation resistances'",225
+[VALUE_DESCRIPTION] "Request 'isolation state'",224
+[VALUE_DESCRIPTION] "Request 'Serial number 3'",11
+[VALUE_DESCRIPTION] "Request 'Serial number 2'",10
+[VALUE_DESCRIPTION] "Request 'Serial number 1'",9
+[VALUE_DESCRIPTION] "Request 'Serial number 0'",8
+[VALUE_DESCRIPTION] "Request 'Version 2'",7
+[VALUE_DESCRIPTION] "Request 'Version 1'",6
+[VALUE_DESCRIPTION] "Request 'Version 0'",5
+[VALUE_DESCRIPTION] "Request 'Part name 3'",4
+[VALUE_DESCRIPTION] "Request 'Part name 2'",3
+[VALUE_DESCRIPTION] "Request 'Part name 1'",2
+[VALUE_DESCRIPTION] "Request 'Part name 0'",1
+[VALUE_DESCRIPTION] "Set max battery design voltage",240
+[VALUE_DESCRIPTION] "Restart SIM100 ",193
+[VALUE_DESCRIPTION] "Turn excitation pulse off",98
+[END_TABLE]
+[START_TABLE] Restart_SIM100
+[VALUE_DESCRIPTION] "Signal to restart SIM100",19088743
+[END_TABLE]
+[START_TABLE] Excitation_signal_off
+[VALUE_DESCRIPTION] "Turn off excitation pulse",-559038945
+[END_TABLE]
+[END_VALUE_TABLE]
+
+[NODE] Host,SIM100
+
+[START_DESC]
+[START_DESC_NET]
+[END_DESC_NET]
+
+[START_DESC_NODE]
+[END_DESC_NODE]
+
+[START_DESC_MSG]
+168820992 X "Response of SIM100 to Set Max_battery_working_voltage request from Host";
+[END_DESC_MSG]
+
+[START_DESC_SIG]
+168820993 X Restart "Restarts the operation of SIM100.";
+168820993 X Excitation_pulse_off "Sending 0xDEADBE1F with SIM_Request_mux = 0x62 disables the excitation pulse of the SIM100.   In order to re-enable it a Restart message has to be sent.";
+168820993 X Max_battery_working_voltage "Sets the maximum battery operating voltage (in Volts)";
+168820992 X Vp_hi_res "'Vp_hi_res' signal is the positive  terminal voltage with reference to chassis, reported in µV. It is calculated as the average over the last second and it is updated every 500 ms";
+168820992 X Vn_hi_res "'Vn_hi_res' signal is the negative terminal voltage with reference to chassis, reported in µV. It is calculated as the average over the last second and it is updated every 500 ms";
+168820992 X Max_battery_working_voltage "Sets the maximum battery operating voltage (in Volts)";
+168820992 X Hardware_Error "0 – No hardware error1 – Hardware error. The host should perform a “Read SIM100 Error Flags” operation in order to resolve the issue";
+168820992 X Err_CH "0 - CH1 and CH2 connections are good (chassis connections)1 - CH1 or CH2 connection is broken";
+168820992 X No_New_Estimates "0 – The flag is zero when new and unread isolation values have been calculated.1 – Isolation values have not been updated since the last read. ";
+168820992 X High_Uncertaintly "0 – Uncertainty of calculated values is less than 5%1 – Uncertainty values are higher than 5%.";
+168820992 X High_Battery_Voltage "0 – Observed battery voltage is less than the specified Maximum Working Voltage.1 – The observed battery voltage value is higher than the specified maximum working voltage value.";
+168820992 X Low_Battery_Voltage "0 – Observed battery voltage higher than 15 V1 – Observed battery voltage less than 15 V.";
+168820992 X Isolation_status_bits "00 – Isolation status OK10 – Warning. Isolation resistance < 500 Ohm/V limit.11- Isolation fault. Isolation resistance <100 Ohm/V limit.";
+168820992 X Err_Vpwr "0 - Power supply level is good1 - Power supply level is out of range";
+168820992 X Err_Vexi "0 - Excitation voltage level is correct1 - Excitation voltage level is out of specs";
+168820992 X Err_VxR "0 - VX1 and VX2 connections are correct1 - VX1 and VX2 connections are reversed";
+168820992 X Err_Vx1 "0 - VX1 connection is good (SIM100 to battery positive terminal connection)1 - VX1 connection is brokenCH0";
+168820992 X Err_Vx2 "0 - VX2 connection is good (SIM100 to battery negative terminal connection)1 - VX2 connection is broken";
+168820992 X Vb_max "Maximum value of IT power supply.  Must be set by the Host.  If not set by Host it becomes the maximum actual value recorded by SIM100MOD.  ";
+168820992 X Vb "Reports voltage of the monitored IT power system.  The reported value is averaged and updated every100 ms.";
+168820992 X Vn "Potential between negative IT system power rail and chassis.  Value is the average between two readings by the Host.  It is updated every 10 ms. If two successive readings occur faster than 10 ms  SIM100 will report the previous value.";
+168820992 X Vp "Potential between positive IT system power rail and chassis.  Value is the average between two readings by the Host.  It is updated every 10 ms. If two successive readings occur faster than 10 ms  SIM100 will report the previously calculated value.";
+168820992 X Cn_uncertainty "Cn estimate uncertainty expressed in %";
+168820992 X Cn "Estimated value of capacitances Cn in nF. ";
+168820992 X Cp_uncertainty "Cp estimate uncertainty expressed in % If the battery voltage is below 15 Volts or the battery is disconnected Cp returns the parallel combination value of Cp||Cn, and Cn returns 0xFFFF with uncertainty for Cn set to 0x00.";
+168820992 X Cp "Estimated values of capacitance Cp.";
+168820992 X Energy_stored "This is the maximum energy that can be stored in the parallel combination of Y capacitors between the battery and chassis at the maximum working voltage.";
+168820992 X Electrical_isolation "Minimum resistance isolation path between the IT grounded system and the chassis. The value is calculated based on the battery’s Maximum Working Voltage.";
+168820992 X OpCode_mux "Identifies the contents of the message";
+[END_DESC_SIG]
+[END_DESC]
+
+[START_PARAM]
+[START_PARAM_NET]
+"ProtocolType",STRING,"CANopen"
+"BusType",STRING,"CAN"
+[END_PARAM_NET]
+
+[START_PARAM_NODE]
+[END_PARAM_NODE]
+
+[START_PARAM_MSG]
+[END_PARAM_MSG]
+
+[START_PARAM_SIG]
+[END_PARAM_SIG]
+
+[START_PARAM_NODE_RX_SIG]
+[END_PARAM_NODE_RX_SIG]
+
+[START_PARAM_NODE_TX_MSG]
+[END_PARAM_NODE_TX_MSG]
+[END_PARAM]
+
+[START_PARAM_VAL]
+[START_PARAM_NET_VAL]
+"BusType","CAN"
+[END_PARAM_NET_VAL]
+
+[START_PARAM_NODE_VAL]
+[END_PARAM_NODE_VAL]
+
+[START_PARAM_MSG_VAL]
+[END_PARAM_MSG_VAL]
+
+[START_PARAM_SIG_VAL]
+[END_PARAM_SIG_VAL]
+
+[END_PARAM_VAL]
+
+
+[START_NOT_SUPPORTED]
+[END_NOT_SUPPORTED]
+
+[START_NOT_PROCESSED]
+	PZ_
+	ON_QRS_
+	ON_
+	INY_
+	PNG_QRS_
+	PNG_
+	SVYGRE
+	ON_QRS_QRS_
+	RI_QNGN_
+	RAIINE_QNGN_
+	FTGLCR_
+	FTGLCR_INY_
+	ON_QRS_FTGLCR_
+	ON_FTGLCR_
+	FVT_GLCR_ERS_
+	INY_GNOYR_
+	FVT_TEBHC_
+	FVT_INYGLCR_
+	FVTGLCR_INYGLCR_
+	OB_GK_OH_
+	ON_QRS_ERY_
+	ON_ERY_
+	ON_QRS_QRS_ERY_
+	OH_FT_ERY_
+	OH_RI_ERY_
+	OH_OB_ERY_
+	FT_ZHY_INY_
+OF_:
+FVT_TEBHC_ 2316304640 Frevny_ahzore 1 : Frevny_ahzore_3 Frevny_ahzore_2 Frevny_ahzore_1 Frevny_ahzore_0;
+FVT_TEBHC_ 2316304640 Irefvba 1 : Irefvba_2 Irefvba_1 Irefvba_0;
+FVT_TEBHC_ 2316304640 Cneg_ahzore 1 : Cneg_anzr_3 Cneg_anzr_2 Cneg_anzr_1 Cneg_anzr_0;
+FVT_TEBHC_ 2316304640 Reebe_syntf 1 : Ree_PU Ree_Icje Ree_Irkv Ree_IkE Ree_Ik1 Ree_Ik2;
+FVT_TEBHC_ 2316304640 onggrel_ibygntr 1 : Io_znk_hapregnvagl Io_znk Io_hapregnvagl Io;
+FVT_TEBHC_ 2316304640 ibygntrf_Ic_naq_Ia 1 : Ia_hapregnvagl Ia Ic_hapregnvagl Ic;
+FVT_TEBHC_ 2316304640 vfbyngvba_pncnpvgnaprf 1 : Pa_hapregnvagl Pa Pc_hapregnvagl Pc;
+FVT_TEBHC_ 2316304640 vfbyngvba_erfvfgnaprf 1 : Ea_hapregnvagl Ea Ec_hapregnvagl Ec;
+FVT_TEBHC_ 2316304640 vfbyngvba_fgngr 1 : Raretl_fgberq_hapregnvagl Raretl_fgberq Ryrpgevpny_vfbyngvba_hapregnvagl Ryrpgevpny_vfbyngvba;
+FVT_TEBHC_ 2316304640 Fgnghf_ovgf 1 : Uneqjner_Reebe Ab_Arj_Rfgvzngrf Uvtu_Hapregnvagyl Uvtu_Onggrel_Ibygntr Ybj_Onggrel_Ibygntr Vfbyngvba_fgnghf_ovgf;
+FT_ZHY_INY_ 2316304640 Uneqjner_Reebe BcPbqr_zhk 224-229;
+FT_ZHY_INY_ 2316304640 Ab_Arj_Rfgvzngrf BcPbqr_zhk 224-229;
+FT_ZHY_INY_ 2316304640 Uvtu_Hapregnvagyl BcPbqr_zhk 224-229;
+FT_ZHY_INY_ 2316304640 Uvtu_Onggrel_Ibygntr BcPbqr_zhk 224-229;
+FT_ZHY_INY_ 2316304640 Ybj_Onggrel_Ibygntr BcPbqr_zhk 224-229;
+FT_ZHY_INY_ 2316304640 Vfbyngvba_fgnghf_ovgf BcPbqr_zhk 224-229;
+
+[END_NOT_PROCESSED]

@@ -140,27 +140,29 @@
 /*
  *Bender
  */
-#define IO_PIN_BENDER_SUPPLY_ENABLE            IO_PH_2     /* package pin:43 */
-#define IO_PIN_BENDER_OK                       IO_PH_5     /* package pin:46 */
-#define IO_PIN_BENDER_PWM                      IO_PA_3     /* package pin:47 */
+//#define IO_PIN_BENDER_SUPPLY_ENABLE            IO_PH_2     /* package pin:43 */
+//#define IO_PIN_BENDER_OK                       IO_PH_5     /* package pin:46 */
+//#define IO_PIN_BENDER_PWM                      IO_PA_3     /* package pin:47 */
 
 /*
  *Contactors' Controll and Feedback Pins
  */
 #define IO_PIN_INTERLOCK_CONTROL               IO_PD_4     /* package pin:146 */
 #define IO_PIN_INTERLOCK_FEEDBACK              IO_PD_5     /* package pin:147 */
-#define IO_PIN_CONTACTOR_0_CONTROL             IO_PI_2     /* package pin:133 */
-#define IO_PIN_CONTACTOR_0_FEEDBACK            IO_PH_13    /* package pin:128 */
+#define IO_PIN_CONTACTOR_SUPPLY_SHUTDOWN	   IO_PC_6	   /* package pin:115 */
+#define IO_PIN_CONTACTOR_SUPPLY_FAULT		   IO_PC_7     /* package pin:116 */
+#define IO_PIN_CONTACTOR_0_CONTROL             IO_PI_0     /* package pin:131 */
+#define IO_PIN_CONTACTOR_0_FEEDBACK            IO_PH_15    /* package pin:130 */
 #define IO_PIN_CONTACTOR_1_CONTROL             IO_PI_1     /* package pin:132 */
 #define IO_PIN_CONTACTOR_1_FEEDBACK            IO_PH_14    /* package pin:129 */
-#define IO_PIN_CONTACTOR_2_CONTROL             IO_PI_0     /* package pin:131 */
-#define IO_PIN_CONTACTOR_2_FEEDBACK            IO_PH_15    /* package pin:130 */
-#define IO_PIN_CONTACTOR_3_CONTROL             IO_PA_9     /* package pin:120 */
-#define IO_PIN_CONTACTOR_3_FEEDBACK            IO_PC_6     /* package pin:115 */
-#define IO_PIN_CONTACTOR_4_CONTROL             IO_PA_8     /* package pin:119 */
-#define IO_PIN_CONTACTOR_4_FEEDBACK            IO_PC_7     /* package pin:116 */
-#define IO_PIN_CONTACTOR_5_CONTROL             IO_PC_9     /* package pin:118 */
-#define IO_PIN_CONTACTOR_5_FEEDBACK            IO_PC_8     /* package pin:117 */
+#define IO_PIN_CONTACTOR_2_CONTROL             IO_PI_2     /* package pin:133 */
+#define IO_PIN_CONTACTOR_2_FEEDBACK            IO_PH_13    /* package pin:128 */
+#define IO_PIN_CONTACTOR_3_CONTROL             IO_PI_3     /* package pin:134 */
+#define IO_PIN_CONTACTOR_3_FEEDBACK            IO_PC_8     /* package pin:117 */
+//#define IO_PIN_CONTACTOR_4_CONTROL             IO_PA_8     /* package pin:119 */
+//#define IO_PIN_CONTACTOR_4_FEEDBACK            IO_PC_7     /* package pin:116 */
+//#define IO_PIN_CONTACTOR_5_CONTROL             IO_PC_9     /* package pin:118 */
+//#define IO_PIN_CONTACTOR_5_FEEDBACK            IO_PC_8     /* package pin:117 */
 #define IO_PIN_CONTACTOR_6_CONTROL             IO_PC_10    /* package pin:139 */
 #define IO_PIN_CONTACTOR_6_FEEDBACK            IO_PC_11    /* package pin:140 */
 #define IO_PIN_CONTACTOR_7_CONTROL             IO_PD_2     /* package pin:144 */
@@ -175,31 +177,30 @@
 #define IO_PIN_BMS_INTERFACE_SPI_SCK           IO_PA_5     /* package pin:51 */
 #define IO_PIN_BMS_INTERFACE_SPI_MISO          IO_PA_6     /* package pin:52 */
 #define IO_PIN_BMS_INTERFACE_SPI_MOSI          IO_PA_7     /* package pin:53 */
-#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_NSS      IO_PB_12    /* package pin:92 */
-#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_SCK      IO_PD_3     /* package pin:145 */
-#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_MISO     IO_PB_14    /* package pin:94 */
-#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_MOSI     IO_PB_15    /* package pin:95 */
+#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_NSS  IO_PB_5     /* package pin:63 */
+#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_SCK  IO_PD_3     /* package pin:145 */
+#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_MISO IO_PB_14    /* package pin:94 */
+#define IO_PIN_TO_OTHER_MCU_INTERFACE_SPI_MOSI IO_PB_15    /* package pin:95 */
 #define IO_PIN_TO_FPGA_INTERFACE_SPI_NSS       IO_PF_6     /* package pin:24 */
 #define IO_PIN_TO_FPGA_INTERFACE_SPI_SCK       IO_PF_7     /* package pin:25 */
 #define IO_PIN_TO_FPGA_INTERFACE_SPI_MISO      IO_PF_8     /* package pin:26 */
 #define IO_PIN_TO_FPGA_INTERFACE_SPI_MOSI      IO_PF_9     /* package pin:27 */
-#define IO_PIN_CAN_0_TRANS_STANDBY_CONTROL     IO_PC_12    /* package pin:141 */
-#define IO_PIN_CAN_0_TX                        IO_PB_13    /* package pin:93 */
-#define IO_PIN_CAN_0_RX                        IO_PB_5     /* package pin:163 */
-#define IO_PIN_CAN_1_TRANS_STANDBY_CONTROL     IO_PB_7     /* package pin:165 */
-#define IO_PIN_CAN_1_RX                        IO_PB_8     /* package pin:167 */
-#define IO_PIN_CAN_1_TX                        IO_PB_9     /* package pin:168 */
-#define IO_PIN_FTDI_TX                         IO_PB_10    /* package pin:79 */
-#define IO_PIN_FTDI_RX                         IO_PB_11    /* package pin:80 */
+#define IO_PIN_CAN_0_TX                        IO_PA_12    /* package pin:123 */
+#define IO_PIN_CAN_0_RX                        IO_PA_11    /* package pin:122 */
+#define IO_PIN_CAN_1_RX                        IO_PB_12    /* package pin:92  */
+#define IO_PIN_CAN_1_TX                        IO_PB_13    /* package pin:93  */
+#define IO_PIN_I2C_0_SCL					   IO_PA_8	   /* package pin:119 */
+#define IO_PIN_I2C_0_SDA					   IO_PC_9     /* package pin:118 */
+#define IO_PIN_FTDI_TX                         IO_PB_10    /* package pin:79  */
+#define IO_PIN_FTDI_RX                         IO_PB_11    /* package pin:80  */
 #define IO_PIN_RS485_NRE                       IO_PG_2     /* package pin:106 */
 #define IO_PIN_RS485_DE                        IO_PG_3     /* package pin:107 */
-#define IO_PIN_RS485_TX                        IO_PA_2     /* package pin:42 */
-#define IO_PIN_RS485_RX                        IO_PD_6
-
-#define IO_PIN_BMS_INTERFACE_0_GPIO_0          IO_PA_10    /* package pin:121 */
-#define IO_PIN_BMS_INTERFACE_0_GPIO_1          IO_PA_11    /* package pin:122 */
-#define IO_PIN_BMS_INTERFACE_0_GPIO_2          IO_PA_12    /* package pin:123 */
-#define IO_PIN_BMS_INTERFACE_ISOSPI_DIRECTION  IO_PB_4     /* package pin:162 */
+#define IO_PIN_RS485_TX                        IO_PA_9     /* package pin:120 */
+#define IO_PIN_RS485_RX                        IO_PA_10	   /* package pin:121 */
+#define IO_PIN_BMS_INTERFACE_0_GPIO_0          IO_PA_2     /* package pin:42  */
+#define IO_PIN_BMS_INTERFACE_0_GPIO_1          IO_PB_8     /* package pin:167 */
+#define IO_PIN_BMS_INTERFACE_0_GPIO_2          IO_PB_9     /* package pin:168 */
+#define IO_PIN_BMS_INTERFACE_0_GPIO_3		   IO_PB_4     /* package pin:162 */
 
 /*
  *Isolated In- and Outputs
@@ -280,16 +281,20 @@
 /*
  *Pins free to be used
  */
-/* FREE FOR USAGE                                 IO_PC_13    package pin:8 */
-/* FREE FOR USAGE                                 IO_PI_10    package pin:12 */
-/* FREE FOR USAGE                                 IO_PI_11    package pin:13 */
-/* FREE FOR USAGE                                 IO_PF_10    package pin:28 */
-/* FREE FOR USAGE                                 IO_PG_6     package pin:110 */
-/* FREE FOR USAGE                                 IO_PG_7     package pin:111 */
-/* FREE FOR USAGE                                 IO_PI_3     package pin:134 */
-/* FREE FOR USAGE                                 IO_PD_7     package pin:151 */
-/* FREE FOR USAGE                                 IO_PI_7     package pin:176 */
-
+/* PH_2     package pin: */
+/* PH_5     package pin: */
+/* PF_10     package pin: */
+/* PI_11     package pin: */
+/* PI_10     package pin: */
+/* PI_7     package pin: */
+/* PG_7     package pin: */
+/* PG_6     package pin: */
+/* PC_12     package pin: */
+/* PC_13     package pin: */
+/* PB_7     package pin: */
+/* PB_8     package pin: */
+/* PB_9     package pin: */
+/* PA_2     package pin: */
 
 /*================== Constant and Variable Definitions ====================*/
 

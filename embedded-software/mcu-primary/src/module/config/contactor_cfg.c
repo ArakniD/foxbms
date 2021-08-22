@@ -85,6 +85,13 @@ CONT_ELECTRICAL_STATE_s cont_contactor_states[BS_NR_OF_CONTACTORS] = {
 #endif /* BS_SEPARATE_POWERLINES == 1 */
 };
 
+#if BS_EFUSE_ON_CONTACTORS == 1
+CONT_EFUSE_s cont_contactor_efuse = {
+		.reset_pin = CONT_EFUSE_RESET,
+		.status_pin = CONT_EFUSE_STATUS
+};
+#endif
+
 const uint8_t cont_contactors_config_length = sizeof(cont_contactors_config)/sizeof(cont_contactors_config[0]);
 const uint8_t cont_contactors_states_length = sizeof(cont_contactor_states)/sizeof(cont_contactor_states[0]);
 /*================== Function Prototypes ==================================*/
@@ -120,7 +127,9 @@ STD_RETURN_TYPE_e CONT_CheckPrecharge(CONT_WHICH_POWERLINE_e caller) {
         } else {
             retVal = E_NOT_OK;
         }
-    } else if (caller == CONT_POWERLINE_CHARGE) {
+    }
+#if BS_SEPARATE_POWERLINES == 1
+    else if (caller == CONT_POWERLINE_CHARGE) {
         cont_prechargeVoltDiff_mV = 0.0;
         /* Voltage difference between V1 and V3 of Isabellenhuette current sensor */
         if (current_tab.voltage[0] > current_tab.voltage[2]) {
@@ -135,6 +144,7 @@ STD_RETURN_TYPE_e CONT_CheckPrecharge(CONT_WHICH_POWERLINE_e caller) {
             retVal = E_NOT_OK;
         }
     }
+#endif
     return retVal;
 }
 
@@ -179,7 +189,9 @@ STD_RETURN_TYPE_e CONT_CheckFuse(CONT_WHICH_POWERLINE_e caller) {
             /* Can't draw any conclusions about fuse state -> do not return E_NOT_OK */
             fuseState = E_OK;
         }
-    } else if (caller == CONT_POWERLINE_CHARGE) {
+    }
+#if BS_SEPARATE_POWERLINES == 1
+    else if (caller == CONT_POWERLINE_CHARGE) {
         /* Fuse state can only be checked if plus and minus contactors are closed. */
         if ((((contFeedbackTab.contactor_feedback & 0x08) == 0x08) ||
                 ((contFeedbackTab.contactor_feedback & 0x10) == 0x10)) &&
@@ -209,6 +221,7 @@ STD_RETURN_TYPE_e CONT_CheckFuse(CONT_WHICH_POWERLINE_e caller) {
             fuseState = E_OK;
         }
     }
+#endif
 #if BS_CHECK_FUSE_PLACED_IN_NORMAL_PATH == TRUE
     if (fuseState == E_OK) {
         /* Fuse state ok -> check precharging */
@@ -232,4 +245,30 @@ STD_RETURN_TYPE_e CONT_CheckFuse(CONT_WHICH_POWERLINE_e caller) {
     return E_OK;
 #endif /* BS_CHECK_FUSE_PLACED_IN_NORMAL_PATH || BS_CHECK_FUSE_PLACED_IN_CHARGE_PATH */
 }
+
+STD_RETURN_TYPE_e CONT_CheckContactorEFuse()
+{
+#if BS_EFUSE_ON_CONTACTORS != 1
+	return E_OK;
+#else
+	STD_RETURN_TYPE_e retVal = E_NOT_OK;
+	IO_PIN_STATE_e pinstate = IO_PIN_RESET;
+	taskENTER_CRITICAL();
+	pinstate = IO_ReadPin(cont_contactor_efuse.status_pin);
+	taskEXIT_CRITICAL();
+	if (IO_PIN_SET == pinstate) {
+		/* eFuse state ok  */
+		DIAG_Handler(DIAG_CH_CONTACTOR_EFUSE, DIAG_EVENT_OK, 0);
+		retVal = E_OK;
+	} else {
+		/* eFuse state NOT ok  */
+		DIAG_Handler(DIAG_CH_CONTACTOR_EFUSE, DIAG_EVENT_NOK, 0);
+		retVal = E_NOT_OK;
+	}
+
+	return retVal;
+#endif
+}
+
+
 #endif /* BUILD_MODULE_ENABLE_CONTACTOR */

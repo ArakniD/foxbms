@@ -1,0 +1,10 @@
+Output: bom
+Type  : BOM
+From  : Variant [automotive] of Project [slave-12-ltc6811-1.PrjPcb]
+   Generated File[bom-slave-12-ltc6811-1(automotive).xlsx]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 1:16:06 PM On 13/02/2020

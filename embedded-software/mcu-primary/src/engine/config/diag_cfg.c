@@ -233,6 +233,9 @@ DIAG_CH_CFG_s  diag_ch_cfg[] = {
     {DIAG_CH_CURRENT_SENSOR_RESPONDING,                 "CURRENT_SENSOR_RESPONDING",            DIAG_ERROR_CAN_SENSOR_SENSITIVITY,        DIAG_RECORDING_ENABLED, DIAG_CAN_SENSOR_PRESENT, DIAG_error_cancurrentsensor},
 
 #if BUILD_MODULE_ENABLE_CONTACTOR == 1
+	/* Contactor eFuse Error */
+	{DIAG_CH_CONTACTOR_EFUSE,                           "CONTACTOR_POWER_eFUSE",                DIAG_ERROR_CONTACTOR_FUSE_SENSITIVITY,    DIAG_RECORDING_ENABLED, DIAG_ENABLED, DIAG_cont_feedback },
+
     /* Contactor Damage Error */
     {DIAG_CH_CONTACTOR_DAMAGED,                         "CONTACTOR_DAMAGED",                    DIAG_ERROR_SENSITIVITY_HIGH,              DIAG_RECORDING_ENABLED, DIAG_ENABLED, dummyfu},
     {DIAG_CH_CONTACTOR_OPENING,                         "CONTACTOR_OPENING",                    DIAG_ERROR_SENSITIVITY_HIGH,              DIAG_RECORDING_ENABLED, DIAG_ENABLED, dummyfu},
@@ -820,6 +823,13 @@ void DIAG_cont_feedback(DIAG_CH_ID_e ch_id, DIAG_EVENT_e event) {
         if (event == DIAG_EVENT_NOK) {
             error_flags.charge_precharge = 1;
         }
+    } else if (ch_id == DIAG_CH_CONTACTOR_EFUSE) {
+    	if (event == DIAG_EVENT_RESET) {
+			error_flags.fuse_state_contactors = 0;
+		}
+		if (event == DIAG_EVENT_NOK) {
+			error_flags.fuse_state_contactors = 1;
+		}
     }
 }
 
